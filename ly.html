@@ -2,821 +2,832 @@
 <html lang="zh-CN">
 
 <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="Keywords" content="林熙导航网,林熙网址收录,在线工具，林熙资源网，林熙blog"/>
-    <meta name="description" content="林熙导航网，免费收录实用网址大全！"/>
-    <title>⎛⎝ 林熙导航网 ⎠⎞丨春晚在线看</title>
-    <link href="/favicon.ico" rel="icon">
-    <body oncontextmenu=self.event.returnValue=false>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
-    <style>
+ <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <meta name="Keywords" content="林熙导航网,林熙网址收录,在线工具，林熙资源网，林熙blog"/>
+ <meta name="description" content="春晚在线看，免费在线观看历届春晚！"/>
+ <title>⎛⎝ 林熙导航网 ⎠⎞丨春晚在线看</title>
+ <link href="/favicon.ico" rel="icon">
+ <body oncontextmenu=self.event.returnValue=false>
+ <style>
+ @font-face {
+  font-family: "乐米柔和圆体";
+  src: url("https://57dh.sylu.cc/%E4%B9%90%E7%B1%B3%E6%B2%90%E5%92%8C%E5%9C%86%E4%BD%93.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap; /* 字体没加载完先用系统字体，避免空白文字 */
+}
+
+/* 全局全部网页使用该字体，保留兜底系统字体 */
+* {
+  font-family: "乐米柔和圆体", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+}
 @font-face {
-    font-family: 'MyCustomFont';
-    src:url('/kl.ttf') format('truetype');
-    font-weight: normal;
-    font-style: normal;
+ font-family: 'MyCustomFont';
+ src:url('/kl.ttf') format('truetype');
+ font-weight: normal;
+ font-style: normal;
 }
 
 * {
-    font-family: 'MyCustomFont', sans-serif;
+ font-family: 'MyCustomFont', sans-serif;
 }
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-        
-        /* 暗色拟态核心背景：深灰基调，统一暗色拟态视觉基础 */
-        body {
-            background: #2b2f36;
-            color: #c8cdd6;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            min-height: 100vh;
-            padding: 0;
-            line-height: 1.6;
-            scroll-behavior: smooth;
-            display: flex;
-            flex-direction: column;
-            overflow-x: hidden;
-        }
-        
-        /* 导航菜单样式 - 新拟态 */
-        .navbar {
-            background: #2d3139;
-            padding: 0 20px;
-            position: relative;
-            z-index: 100;
-            box-shadow: 
-                8px 8px 16px #1f2228,
-                -8px -8px 16px #3b4049;
-            border-radius: 0 0 20px 20px;
-        }
-        
-        .nav-container {
-            max-width: 1600px;
-            margin: 0 auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            height: 70px;
-        }
-        
-        .logo {
-            color: #cbd2dc;
-            font-size: 1.5rem;
-            font-weight: bold;
-            text-decoration: none;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-        
-        .logo i {
-            color: #8b95a3;
-        }
-        
-        .nav-links {
-            display: flex;
-            list-style: none;
-            gap: 30px;
-        }
-        
-        .nav-links a {
-            color: #aeb6c2;
-            text-decoration: none;
-            font-size: 1rem;
-            transition: all 0.3s ease;
-            padding: 8px 15px;
-            border-radius: 10px;
-            position: relative;
-        }
-        
-        .nav-links a:hover {
-            color: #4299e1;
-            box-shadow: 
-                inset 4px 4px 8px #1f2228,
-                inset -4px -4px 8px #3b4049;
-        }
-        
-        .nav-links a.active {
-            color: #4299e1;
-            box-shadow: 
-                inset 4px 4px 8px #1f2228,
-                inset -4px -4px 8px #3b4049;
-        }
-        
-        /* 汉堡菜单按钮 - 新拟态 
-           修复：电脑端默认隐藏，移动端显示 */
-        .menu-toggle {
-            cursor: pointer;
-            font-size: 1.5rem;
-            color: #aeb6c2;
-            width: 45px;
-            height: 45px;
-            border-radius: 50%;
-            display: none; /* 电脑端默认隐藏 */
-            align-items: center;
-            justify-content: center;
-            box-shadow: 
-                4px 4px 8px #1f2228,
-                -4px -4px 8px #3b4049;
-        }
-        
-        .container {
-            max-width: 1600px;
-            margin: 0 auto;
-            padding: 20px 20px;
-            width: 100%;
-        }
-        
-        /* 网址分类说明 - 暗色拟态卡片 */
-        .url-category-info {
-            background: #2b2f36;
-            border-radius: 12px;
-            padding: 15px 20px;
-            margin-bottom: 10px;
-            width: 100%;
-            /* 暗色拟态外阴影 */
-            box-shadow: 6px 6px 12px rgba(0, 0, 0, 0.55),
-                        -6px -6px 12px rgba(255, 255, 255, 0.05);
-        }
-        
-        .url-category-info h2 {
-            color: #eef1f6;
-            margin-bottom: 8px;
-            font-size: 1.3rem;
-            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.6);
-        }
-        
-        .url-category-info p {
-            color: #8b92a0;
-            margin-bottom: 0;
-        }
-        
-        /* 网址按钮区域 - 暗色拟态 */
-        .url-buttons {
-            margin: 10px auto 15px;
-            padding: 15px 20px;
-            max-width: 100%;
-            width: 100%;
-            background: #2b2f36;
-            border-radius: 12px;
-            box-shadow: 6px 6px 12px rgba(0, 0, 0, 0.55),
-                        -6px -6px 12px rgba(255, 255, 255, 0.05);
-        }
-        
-        .url-grid {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr); /* 网页端固定4列 */
-            gap: 15px;
-            width: 100%;
-        }
-        
-        /* 暗色拟态按钮核心样式 */
-        .url-button {
-            display: inline-block;
-            background: #2b2f36;
-            border-radius: 10px;
-            color: #c8cdd6;
-            padding: 12px 15px;
-            text-decoration: none;
-            font-size: 1rem;
-            font-weight: 500;
-            text-align: center;
-            /* 暗色拟态外阴影 */
-            box-shadow: 4px 4px 9px rgba(0, 0, 0, 0.55),
-                        -4px -4px 9px rgba(255, 255, 255, 0.05);
-            transition: all 0.3s ease;
-            width: 100%;
-            border: none;
-        }
-        
-        .url-button:hover {
-            /* 暗色拟态按压效果（内阴影） */
-            box-shadow: inset 4px 4px 9px rgba(0, 0, 0, 0.55),
-                        inset -4px -4px 9px rgba(255, 255, 255, 0.05);
-            color: #eef1f6;
-            transform: translateY(0); /* 取消原有位移，适配拟态风格 */
-        }
-        
-        /* 返回顶部按钮 - 暗色拟态 */
-        .back-to-top {
-            position: fixed;
-            bottom: 30px;
-            right: 30px;
-            background: #2b2f36;
-            color: #c8cdd6;
-            width: 50px;
-            height: 50px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.5rem;
-            /* 暗色拟态外阴影 */
-            box-shadow: 5px 5px 11px rgba(0, 0, 0, 0.55),
-                        -5px -5px 11px rgba(255, 255, 255, 0.05);
-            cursor: pointer;
-            opacity: 0;
-            visibility: hidden;
-            transition: all 0.3s ease;
-            z-index: 99;
-            border: none;
-        }
-        
-        .back-to-top.show {
-            opacity: 1;
-            visibility: visible;
-        }
-        
-        .back-to-top.hide {
-            opacity: 0;
-            visibility: hidden;
-        }
-        
-        .back-to-top:hover {
-            /* 暗色拟态按压 */
-            box-shadow: inset 5px 5px 11px rgba(0, 0, 0, 0.55),
-                        inset -5px -5px 11px rgba(255, 255, 255, 0.05);
-            color: #eef1f6;
-            transform: translateY(0);
-        }
-        
-        /* 底部版权信息 - 暗色拟态 */
-        footer {
-            background: #2b2f36;
-            margin-top: auto;
-            padding: 20px 0;
-            /* 暗色拟态上阴影 */
-            box-shadow: 0 -5px 10px rgba(0, 0, 0, 0.35);
-        }
-        
-        .copyright {
-            max-width: 1600px;
-            margin: 0 auto;
-            padding: 0 20px;
-            text-align: center;
-            color: #8b92a0;
-            font-size: 0.9rem;
-        }
-        
-        .copyright p {
-            margin: 5px 0;
-        }
-        
-        .copyright a {
-            color: #c8cdd6;
-            text-decoration: none;
-            transition: all 0.3s ease;
-            padding: 4px 8px;
-            border-radius: 4px;
-            box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.55),
-                        -2px -2px 4px rgba(255, 255, 255, 0.05);
-        }
-        
-        .copyright a:hover {
-            color: #eef1f6;
-            box-shadow: inset 2px 2px 4px rgba(0, 0, 0, 0.55),
-                        inset -2px -2px 4px rgba(255, 255, 255, 0.05);
-            text-decoration: none;
-        }
-        
-        /* 在线留言板 - 暗色拟态 */
-        .message-board {
-            background: #2b2f36;
-            border-radius: 12px;
-            padding: 20px 22px;
-            margin: 10px auto 15px;
-            width: 100%;
-            box-shadow: 6px 6px 12px rgba(0, 0, 0, 0.55),
-                        -6px -6px 12px rgba(255, 255, 255, 0.05);
-        }
+ * {
+ box-sizing: border-box;
+ margin: 0;
+ padding: 0;
+ }
+ 
+ /* 暗色拟态核心背景：深灰基调，统一暗色拟态视觉基础 */
+ body {
+ background: #2b2f36;
+ color: #c8cdd6;
+ font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ min-height: 100vh;
+ padding: 0;
+ line-height: 1.6;
+ scroll-behavior: smooth;
+ display: flex;
+ flex-direction: column;
+ overflow-x: hidden;
+ }
+ 
+ /* 导航菜单样式 - 新拟态 */
+ .navbar {
+ background: #2d3139;
+ padding: 0 20px;
+ position: relative;
+ z-index: 100;
+ box-shadow: 
+ 8px 8px 16px #1f2228,
+ -8px -8px 16px #3b4049;
+ border-radius: 0 0 20px 20px;
+ }
+ 
+ .nav-container {
+ max-width: 1600px;
+ margin: 0 auto;
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ height: 70px;
+ }
+ 
+ .logo {
+ color: #cbd2dc;
+ font-size: 1.5rem;
+ font-weight: bold;
+ text-decoration: none;
+ display: flex;
+ align-items: center;
+ gap: 10px;
+ }
+ 
+ .logo i {
+ color: #8b95a3;
+ }
+ 
+ .nav-links {
+ display: flex;
+ list-style: none;
+ gap: 30px;
+ }
+ 
+ .nav-links a {
+ color: #aeb6c2;
+ text-decoration: none;
+ font-size: 1rem;
+ transition: all 0.3s ease;
+ padding: 8px 15px;
+ border-radius: 10px;
+ position: relative;
+ }
+ 
+ .nav-links a:hover {
+ color: #4299e1;
+ box-shadow: 
+ inset 4px 4px 8px #1f2228,
+ inset -4px -4px 8px #3b4049;
+ }
+ 
+ .nav-links a.active {
+ color: #4299e1;
+ box-shadow: 
+ inset 4px 4px 8px #1f2228,
+ inset -4px -4px 8px #3b4049;
+ }
+ 
+ /* 汉堡菜单按钮 - 新拟态 
+ 修复：电脑端默认隐藏，移动端显示 */
+ .menu-toggle {
+ cursor: pointer;
+ font-size: 1.5rem;
+ color: #aeb6c2;
+ width: 45px;
+ height: 45px;
+ border-radius: 50%;
+ display: none; /* 电脑端默认隐藏 */
+ align-items: center;
+ justify-content: center;
+ box-shadow: 
+ 4px 4px 8px #1f2228,
+ -4px -4px 8px #3b4049;
+ }
+ 
+ .container {
+ max-width: 1600px;
+ margin: 0 auto;
+ padding: 20px 20px;
+ width: 100%;
+ }
+ 
+ /* 网址分类说明 - 暗色拟态卡片 */
+ .url-category-info {
+ background: #2b2f36;
+ border-radius: 12px;
+ padding: 15px 20px;
+ margin-bottom: 10px;
+ width: 100%;
+ /* 暗色拟态外阴影 */
+ box-shadow: 6px 6px 12px rgba(0, 0, 0, 0.55),
+ -6px -6px 12px rgba(255, 255, 255, 0.05);
+ }
+ 
+ .url-category-info h2 {
+ color: #eef1f6;
+ margin-bottom: 8px;
+ font-size: 1.3rem;
+ text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.6);
+ }
+ 
+ .url-category-info p {
+ color: #8b92a0;
+ margin-bottom: 0;
+ }
+ 
+ /* 网址按钮区域 - 暗色拟态 */
+ .url-buttons {
+ margin: 10px auto 15px;
+ padding: 15px 20px;
+ max-width: 100%;
+ width: 100%;
+ background: #2b2f36;
+ border-radius: 12px;
+ box-shadow: 6px 6px 12px rgba(0, 0, 0, 0.55),
+ -6px -6px 12px rgba(255, 255, 255, 0.05);
+ }
+ 
+ .url-grid {
+ display: grid;
+ grid-template-columns: repeat(4, 1fr); /* 网页端固定4列 */
+ gap: 15px;
+ width: 100%;
+ }
+ 
+ /* 暗色拟态按钮核心样式 */
+ .url-button {
+ display: inline-block;
+ background: #2b2f36;
+ border-radius: 10px;
+ color: #c8cdd6;
+ padding: 12px 15px;
+ text-decoration: none;
+ font-size: 1rem;
+ font-weight: 500;
+ text-align: center;
+ /* 暗色拟态外阴影 */
+ box-shadow: 4px 4px 9px rgba(0, 0, 0, 0.55),
+ -4px -4px 9px rgba(255, 255, 255, 0.05);
+ transition: all 0.3s ease;
+ width: 100%;
+ border: none;
+ }
+ 
+ .url-button:hover {
+ /* 暗色拟态按压效果（内阴影） */
+ box-shadow: inset 4px 4px 9px rgba(0, 0, 0, 0.55),
+ inset -4px -4px 9px rgba(255, 255, 255, 0.05);
+ color: #eef1f6;
+ transform: translateY(0); /* 取消原有位移，适配拟态风格 */
+ }
+ 
+ /* 返回顶部按钮 - 暗色拟态 */
+ .back-to-top {
+ position: fixed;
+ bottom: 30px;
+ right: 30px;
+ background: #2b2f36;
+ color: #c8cdd6;
+ width: 50px;
+ height: 50px;
+ border-radius: 50%;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ font-size: 1.5rem;
+ /* 暗色拟态外阴影 */
+ box-shadow: 5px 5px 11px rgba(0, 0, 0, 0.55),
+ -5px -5px 11px rgba(255, 255, 255, 0.05);
+ cursor: pointer;
+ opacity: 0;
+ visibility: hidden;
+ transition: all 0.3s ease;
+ z-index: 99;
+ border: none;
+ }
+ 
+ .back-to-top.show {
+ opacity: 1;
+ visibility: visible;
+ }
+ 
+ .back-to-top.hide {
+ opacity: 0;
+ visibility: hidden;
+ }
+ 
+ .back-to-top:hover {
+ /* 暗色拟态按压 */
+ box-shadow: inset 5px 5px 11px rgba(0, 0, 0, 0.55),
+ inset -5px -5px 11px rgba(255, 255, 255, 0.05);
+ color: #eef1f6;
+ transform: translateY(0);
+ }
+ 
+ /* 底部版权信息 - 暗色拟态 */
+ footer {
+ background: #2b2f36;
+ margin-top: auto;
+ padding: 20px 0;
+ /* 暗色拟态上阴影 */
+ box-shadow: 0 -5px 10px rgba(0, 0, 0, 0.35);
+ }
+ 
+ .copyright {
+ max-width: 1600px;
+ margin: 0 auto;
+ padding: 0 20px;
+ text-align: center;
+ color: #8b92a0;
+ font-size: 0.9rem;
+ }
+ 
+ .copyright p {
+ margin: 5px 0;
+ }
+ 
+ .copyright a {
+ color: #c8cdd6;
+ text-decoration: none;
+ transition: all 0.3s ease;
+ padding: 4px 8px;
+ border-radius: 4px;
+ box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.55),
+ -2px -2px 4px rgba(255, 255, 255, 0.05);
+ }
+ 
+ .copyright a:hover {
+ color: #eef1f6;
+ box-shadow: inset 2px 2px 4px rgba(0, 0, 0, 0.55),
+ inset -2px -2px 4px rgba(255, 255, 255, 0.05);
+ text-decoration: none;
+ }
+ 
+ /* 在线留言板 - 暗色拟态 */
+ .message-board {
+ background: #2b2f36;
+ border-radius: 12px;
+ padding: 20px 22px;
+ margin: 10px auto 15px;
+ width: 100%;
+ box-shadow: 6px 6px 12px rgba(0, 0, 0, 0.55),
+ -6px -6px 12px rgba(255, 255, 255, 0.05);
+ }
 
-        .msg-form {
-            display: block;
-        }
+ .msg-form {
+ display: block;
+ }
 
-        .msg-row {
-            margin-bottom: 12px;
-        }
+ .msg-row {
+ margin-bottom: 12px;
+ }
 
-        .msg-input, .msg-textarea {
-            background: #2b2f36;
-            border: none;
-            border-radius: 10px;
-            color: #c8cdd6;
-            padding: 12px 15px;
-            width: 100%;
-            font-size: 1rem;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            /* 暗色拟态内阴影（凹陷输入框） */
-            box-shadow: inset 4px 4px 9px rgba(0, 0, 0, 0.55),
-                        inset -4px -4px 9px rgba(255, 255, 255, 0.05);
-            transition: all 0.3s ease;
-        }
+ .msg-input, .msg-textarea {
+ background: #2b2f36;
+ border: none;
+ border-radius: 10px;
+ color: #c8cdd6;
+ padding: 12px 15px;
+ width: 100%;
+ font-size: 1rem;
+ font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ /* 暗色拟态内阴影（凹陷输入框） */
+ box-shadow: inset 4px 4px 9px rgba(0, 0, 0, 0.55),
+ inset -4px -4px 9px rgba(255, 255, 255, 0.05);
+ transition: all 0.3s ease;
+ }
 
-        .msg-input:focus, .msg-textarea:focus {
-            outline: none;
-            color: #eef1f6;
-            box-shadow: inset 6px 6px 12px rgba(0, 0, 0, 0.6),
-                        inset -6px -6px 12px rgba(255, 255, 255, 0.06);
-        }
+ .msg-input:focus, .msg-textarea:focus {
+ outline: none;
+ color: #eef1f6;
+ box-shadow: inset 6px 6px 12px rgba(0, 0, 0, 0.6),
+ inset -6px -6px 12px rgba(255, 255, 255, 0.06);
+ }
 
-        .msg-textarea {
-            min-height: 90px;
-            resize: vertical;
-        }
+ .msg-textarea {
+ min-height: 90px;
+ resize: vertical;
+ }
 
-        .msg-actions {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 12px;
-        }
+ .msg-actions {
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ gap: 12px;
+ }
 
-        .msg-count {
-            color: #8b92a0;
-            font-size: 0.85rem;
-        }
+ .msg-count {
+ color: #8b92a0;
+ font-size: 0.85rem;
+ }
 
-        .msg-submit {
-            width: auto;
-            cursor: pointer;
-            color: #4299e1;
-            flex: 0 0 auto;
-        }
+ .msg-submit {
+ width: auto;
+ cursor: pointer;
+ color: #4299e1;
+ flex: 0 0 auto;
+ }
 
-        .msg-submit:hover {
-            color: #eef1f6;
-        }
+ .msg-submit:hover {
+ color: #eef1f6;
+ }
 
-        .msg-submit:disabled {
-            opacity: 0.6;
-            cursor: not-allowed;
-        }
+ .msg-submit:disabled {
+ opacity: 0.6;
+ cursor: not-allowed;
+ }
 
-        .msg-status {
-            font-size: 0.9rem;
-            min-height: 1.2em;
-            color: #8b92a0;
-        }
+ .msg-status {
+ font-size: 0.9rem;
+ min-height: 1.2em;
+ color: #8b92a0;
+ }
 
-        .msg-status.ok {
-            color: #48bb78;
-        }
+ .msg-status.ok {
+ color: #48bb78;
+ }
 
-        .msg-status.err {
-            color: #f56565;
-        }
+ .msg-status.err {
+ color: #f56565;
+ }
 
-        .msg-list {
-            margin-top: 22px;
-            display: flex;
-            flex-direction: column;
-            gap: 14px;
-        }
+ .msg-list {
+ margin-top: 22px;
+ display: flex;
+ flex-direction: column;
+ gap: 14px;
+ }
 
-        .msg-item {
-            background: #2b2f36;
-            border-radius: 12px;
-            padding: 14px 18px;
-            box-shadow: 6px 6px 12px rgba(0, 0, 0, 0.55),
-                        -6px -6px 12px rgba(255, 255, 255, 0.05);
-        }
+ .msg-item {
+ background: #2b2f36;
+ border-radius: 12px;
+ padding: 14px 18px;
+ box-shadow: 6px 6px 12px rgba(0, 0, 0, 0.55),
+ -6px -6px 12px rgba(255, 255, 255, 0.05);
+ }
 
-        .msg-item-head {
-            display: flex;
-            justify-content: space-between;
-            align-items: baseline;
-            margin-bottom: 6px;
-            gap: 10px;
-        }
+ .msg-item-head {
+ display: flex;
+ justify-content: space-between;
+ align-items: baseline;
+ margin-bottom: 6px;
+ gap: 10px;
+ }
 
-        .msg-item-name {
-            color: #4299e1;
-            font-weight: 600;
-        }
+ .msg-item-name {
+ color: #4299e1;
+ font-weight: 600;
+ }
 
-        .msg-item-time {
-            color: #8b92a0;
-            font-size: 0.8rem;
-            flex: 0 0 auto;
-        }
+ .msg-item-time {
+ color: #8b92a0;
+ font-size: 0.8rem;
+ flex: 0 0 auto;
+ }
 
-        .msg-item-body {
-            color: #c8cdd6;
-            white-space: pre-wrap;
-            word-break: break-word;
-        }
+ .msg-item-body {
+ color: #c8cdd6;
+ white-space: pre-wrap;
+ word-break: break-word;
+ }
 
-        .msg-empty, .msg-loading {
-            color: #8b92a0;
-            text-align: center;
-            padding: 24px 0;
-        }
+ .msg-empty, .msg-loading {
+ color: #8b92a0;
+ text-align: center;
+ padding: 24px 0;
+ }
 
-        /* 内嵌浏览器 / 剧集播放 - 暗色拟态 */
-        .embed-section {
-            background: #2b2f36;
-            border-radius: 12px;
-            padding: 15px 20px;
-            margin: 10px auto 15px;
-            width: 100%;
-            box-shadow: 6px 6px 12px rgba(0, 0, 0, 0.55),
-                        -6px -6px 12px rgba(255, 255, 255, 0.05);
-        }
+ /* 内嵌浏览器 / 剧集播放 - 暗色拟态 */
+ .embed-section {
+ background: #2b2f36;
+ border-radius: 12px;
+ padding: 15px 20px;
+ margin: 10px auto 15px;
+ width: 100%;
+ box-shadow: 6px 6px 12px rgba(0, 0, 0, 0.55),
+ -6px -6px 12px rgba(255, 255, 255, 0.05);
+ }
 
-        .embed-header {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            flex-wrap: wrap;
-            gap: 10px;
-            margin-bottom: 12px;
-        }
+ .embed-header {
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ flex-wrap: wrap;
+ gap: 10px;
+ margin-bottom: 12px;
+ }
 
-        .embed-header h2 {
-            color: #eef1f6;
-            font-size: 1.3rem;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.6);
-        }
+ .embed-header h2 {
+ color: #eef1f6;
+ font-size: 1.3rem;
+ display: flex;
+ align-items: center;
+ gap: 8px;
+ text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.6);
+ }
 
-        .embed-header .embed-sub {
-            color: #8b92a0;
-            font-size: 0.85rem;
-        }
+ .embed-header .embed-sub {
+ color: #8b92a0;
+ font-size: 0.85rem;
+ }
 
-        .embed-body {
-            display: flex;
-            gap: 14px;
-            align-items: stretch;
-            justify-content: center;
-        }
+ .embed-body {
+ display: flex;
+ gap: 14px;
+ align-items: stretch;
+ justify-content: center;
+ }
 
-        .embed-player-col {
-            flex: 0 0 1080px;
-            max-width: 100%;
-            min-width: 0;
-            display: flex;
-            flex-direction: column;
-            gap: 0;
-        }
+ .embed-player-col {
+ flex: 0 0 1080px;
+ max-width: 100%;
+ min-width: 0;
+ display: flex;
+ flex-direction: column;
+ gap: 0;
+ }
 
-        .embed-player-wrap {
-            position: relative;
-            width: 100%;
-            max-width: 100%;
-            aspect-ratio: 16 / 9;
-            background: #1c1f24;
-            border-radius: 10px;
-            overflow: hidden;
-            box-shadow: inset 4px 4px 9px rgba(0, 0, 0, 0.55),
-                        inset -4px -4px 9px rgba(255, 255, 255, 0.04);
-        }
+ .embed-player-wrap {
+ position: relative;
+ width: 100%;
+ max-width: 100%;
+ aspect-ratio: 16 / 9;
+ background: #1c1f24;
+ border-radius: 10px;
+ overflow: hidden;
+ box-shadow: inset 4px 4px 9px rgba(0, 0, 0, 0.55),
+ inset -4px -4px 9px rgba(255, 255, 255, 0.04);
+ }
 
-        .embed-player-wrap iframe {
-            position: absolute;
-            inset: 0;
-            width: 100%;
-            height: 100%;
-            border: 0;
-            background: #fff;
-        }
+ .embed-player-wrap iframe {
+ position: absolute;
+ inset: 0;
+ width: 100%;
+ height: 100%;
+ border: 0;
+ background: #fff;
+ }
 
-        .embed-player-wrap .embed-placeholder {
-            position: absolute;
-            inset: 0;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: #8b92a0;
-            font-size: 0.95rem;
-            text-align: center;
-            padding: 20px;
-        }
+ .embed-player-wrap .embed-placeholder {
+ position: absolute;
+ inset: 0;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ color: #8b92a0;
+ font-size: 0.95rem;
+ text-align: center;
+ padding: 20px;
+ }
 
-        .embed-episodes {
-            flex: 0 0 420px;
-            max-width: 420px;
-            background: #2b2f36;
-            border-radius: 10px;
-            padding: 14px;
-            box-shadow: inset 4px 4px 9px rgba(0, 0, 0, 0.45),
-                        inset -4px -4px 9px rgba(255, 255, 255, 0.04);
-            display: flex;
-            flex-direction: column;
-        }
+ .embed-episodes {
+ flex: 0 0 420px;
+ max-width: 420px;
+ background: #2b2f36;
+ border-radius: 10px;
+ padding: 14px;
+ box-shadow: inset 4px 4px 9px rgba(0, 0, 0, 0.45),
+ inset -4px -4px 9px rgba(255, 255, 255, 0.04);
+ display: flex;
+ flex-direction: column;
+ }
 
-        .embed-episodes .ep-title {
-            color: #eef1f6;
-            font-size: 1rem;
-            margin-bottom: 10px;
-            display: flex;
-            align-items: center;
-            gap: 6px;
-        }
+ .embed-episodes .ep-title {
+ color: #eef1f6;
+ font-size: 1rem;
+ margin-bottom: 10px;
+ display: flex;
+ align-items: center;
+ gap: 6px;
+ }
 
-        .embed-ep-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 10px;
-            overflow-y: auto;
-            flex: 1 1 auto;
-            min-height: 0;
-            max-height: none;
-            padding-right: 4px;
-        }
+ .embed-ep-grid {
+ display: grid;
+ grid-template-columns: repeat(2, 1fr);
+ gap: 10px;
+ overflow-y: auto;
+ flex: 1 1 auto;
+ min-height: 0;
+ max-height: none;
+ padding-right: 4px;
+ }
 
-        .embed-ep {
-            background: #2b2f36;
-            border: none;
-            border-radius: 9px;
-            color: #c8cdd6;
-            padding: 11px 8px;
-            font-size: 0.92rem;
-            cursor: pointer;
-            text-align: center;
-            box-shadow: 4px 4px 9px rgba(0, 0, 0, 0.55),
-                        -4px -4px 9px rgba(255, 255, 255, 0.05);
-            transition: all 0.25s ease;
-        }
+ .embed-ep {
+ background: #2b2f36;
+ border: none;
+ border-radius: 9px;
+ color: #c8cdd6;
+ padding: 11px 8px;
+ font-size: 0.92rem;
+ cursor: pointer;
+ text-align: center;
+ box-shadow: 4px 4px 9px rgba(0, 0, 0, 0.55),
+ -4px -4px 9px rgba(255, 255, 255, 0.05);
+ transition: all 0.25s ease;
+ }
 
-        .embed-ep:hover {
-            color: #eef1f6;
-            box-shadow: inset 4px 4px 9px rgba(0, 0, 0, 0.55),
-                        inset -4px -4px 9px rgba(255, 255, 255, 0.05);
-        }
+ .embed-ep:hover {
+ color: #eef1f6;
+ box-shadow: inset 4px 4px 9px rgba(0, 0, 0, 0.55),
+ inset -4px -4px 9px rgba(255, 255, 255, 0.05);
+ }
 
-        .embed-ep.active {
-            color: #4299e1;
-            box-shadow: inset 4px 4px 9px rgba(0, 0, 0, 0.55),
-                        inset -4px -4px 9px rgba(255, 255, 255, 0.05);
-        }
+ .embed-ep.active {
+ color: #4299e1;
+ box-shadow: inset 4px 4px 9px rgba(0, 0, 0, 0.55),
+ inset -4px -4px 9px rgba(255, 255, 255, 0.05);
+ }
 
-        /* 内嵌浏览器响应式 */
-        @media (max-width: 980px) {
-            .embed-body {
-                flex-direction: column;
-                align-items: center;
-            }
-            .embed-player-col {
-                flex: 1 1 auto;
-                width: 100%;
-            }
-            .embed-episodes {
-                flex: 1 1 auto;
-                max-width: 100%;
-                width: 100%;
-            }
-            .embed-ep-grid {
-                grid-template-columns: repeat(4, 1fr);
-            }
-        }
+ /* 内嵌浏览器响应式 */
+ @media (max-width: 980px) {
+ .embed-body {
+ flex-direction: column;
+ align-items: center;
+ }
+ .embed-player-col {
+ flex: 1 1 auto;
+ width: 100%;
+ }
+ .embed-episodes {
+ flex: 1 1 auto;
+ max-width: 100%;
+ width: 100%;
+ }
+ .embed-ep-grid {
+ grid-template-columns: repeat(4, 1fr);
+ }
+ }
 
-        @media (max-width: 560px) {
-            .embed-ep-grid {
-                grid-template-columns: repeat(3, 1fr);
-            }
-        }
+ @media (max-width: 560px) {
+ .embed-ep-grid {
+ grid-template-columns: repeat(3, 1fr);
+ }
+ }
 
-        /* 响应式适配 */
-        @media (max-width: 1200px) {
-            .container, .nav-container, .copyright {
-                max-width: 1000px;
-            }
-        }
-        
-        @media (max-width: 768px) {
-            /* 移动端仅在这里显示汉堡菜单 */
-            .menu-toggle {
-                display: flex;
-            }
-            
-            .nav-links {
-                position: absolute;
-                top: 70px;
-                left: 0;
-                right: 0;
-                background: #2d3139;
-                flex-direction: column;
-                align-items: center;
-                gap: 0;
-                padding: 20px 0;
-                box-shadow: 
-                    8px 8px 16px #1f2228,
-                    -8px -8px 16px #3b4049;
-                transform: translateY(-100%);
-                opacity: 0;
-                transition: all 0.3s ease;
-                pointer-events: none;
-                border-radius: 0 0 20px 20px;
-            }
-            
-            .nav-links.active {
-                transform: translateY(0);
-                opacity: 1;
-                pointer-events: auto;
-            }
-            
-            .nav-links li {
-                margin: 10px 0;
-            }
-            
-            /* 移动端网址按钮 - 每行两个 */
-            .url-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-            
-            body {
-                padding: 0;
-            }
-            
-            /* 移动端版权信息 */
-            .copyright {
-                font-size: 0.85rem;
-                padding: 0 15px;
-            }
-            
-            .container, .nav-container, .copyright {
-                max-width: 100%;
-                padding: 0 15px;
-            }
-        }
-    </style>
-    <script type="text/javascript">
-        document.addEventListener('DOMContentLoaded', function() {
-            // 导航菜单切换功能（增加容错，避免电脑端报错）
-            const menuToggle = document.querySelector('.menu-toggle');
-            const navLinks = document.querySelector('.nav-links');
-            
-            if (menuToggle && navLinks) {
-                menuToggle.addEventListener('click', function() {
-                    navLinks.classList.toggle('active');
-                });
-            }
-            
-            // 返回顶部功能增强
-            const backToTopButton = document.createElement('div');
-            backToTopButton.className = 'back-to-top hide';
-            backToTopButton.innerHTML = '<i class="bi bi-rocket-fill"></i>';
-            document.body.appendChild(backToTopButton);
-            
-            // 滚动事件监听
-            let lastScrollTop = 0;
-            const scrollThreshold = 200;
-            
-            window.addEventListener('scroll', function() {
-                const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
-                
-                if (scrollTop > scrollThreshold && scrollTop > lastScrollTop) {
-                    backToTopButton.classList.remove('hide');
-                    backToTopButton.classList.add('show');
-                } else if (scrollTop <= scrollThreshold || scrollTop < lastScrollTop - 50) {
-                    backToTopButton.classList.remove('show');
-                    backToTopButton.classList.add('hide');
-                }
-                
-                lastScrollTop = scrollTop <= 0 ? 0 : scrollTop;
-            });
-            
-            // 点击返回顶部
-            backToTopButton.addEventListener('click', function() {
-                const scrollToTop = () => {
-                    const position = window.pageYOffset || document.documentElement.scrollTop;
-                    
-                    if (position > 0) {
-                        window.requestAnimationFrame(scrollToTop);
-                        window.scrollTo(0, position - Math.max(20, position / 10));
-                    }
-                };
-                
-                scrollToTop();
-            });
-        });
-    </script>
+ /* 响应式适配 */
+ @media (max-width: 1200px) {
+ .container, .nav-container, .copyright {
+ max-width: 1000px;
+ }
+ }
+ 
+ @media (max-width: 768px) {
+ /* 移动端仅在这里显示汉堡菜单 */
+ .menu-toggle {
+ display: flex;
+ }
+ 
+ .nav-links {
+ position: absolute;
+ top: 70px;
+ left: 0;
+ right: 0;
+ background: #2d3139;
+ flex-direction: column;
+ align-items: center;
+ gap: 0;
+ padding: 20px 0;
+ box-shadow: 
+ 8px 8px 16px #1f2228,
+ -8px -8px 16px #3b4049;
+ transform: translateY(-100%);
+ opacity: 0;
+ transition: all 0.3s ease;
+ pointer-events: none;
+ border-radius: 0 0 20px 20px;
+ }
+ 
+ .nav-links.active {
+ transform: translateY(0);
+ opacity: 1;
+ pointer-events: auto;
+ }
+ 
+ .nav-links li {
+ margin: 10px 0;
+ }
+ 
+ /* 移动端网址按钮 - 每行两个 */
+ .url-grid {
+ grid-template-columns: repeat(2, 1fr);
+ }
+ 
+ body {
+ padding: 0;
+ }
+ 
+ /* 移动端版权信息 */
+ .copyright {
+ font-size: 0.85rem;
+ padding: 0 15px;
+ }
+ 
+ .container, .nav-container, .copyright {
+ max-width: 100%;
+ padding: 0 15px;
+ }
+ }
+ </style>
+ <script type="text/javascript">
+ document.addEventListener('DOMContentLoaded', function() {
+ // 导航菜单切换功能（增加容错，避免电脑端报错）
+ const menuToggle = document.querySelector('.menu-toggle');
+ const navLinks = document.querySelector('.nav-links');
+ 
+ if (menuToggle && navLinks) {
+ menuToggle.addEventListener('click', function() {
+ navLinks.classList.toggle('active');
+ });
+ }
+ 
+ // 返回顶部功能增强
+ const backToTopButton = document.createElement('div');
+ backToTopButton.className = 'back-to-top hide';
+ backToTopButton.innerHTML = '↑';
+ document.body.appendChild(backToTopButton);
+ 
+ // 滚动事件监听
+ let lastScrollTop = 0;
+ const scrollThreshold = 200;
+ 
+ window.addEventListener('scroll', function() {
+ const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+ 
+ if (scrollTop > scrollThreshold && scrollTop > lastScrollTop) {
+ backToTopButton.classList.remove('hide');
+ backToTopButton.classList.add('show');
+ } else if (scrollTop <= scrollThreshold || scrollTop < lastScrollTop - 50) {
+ backToTopButton.classList.remove('show');
+ backToTopButton.classList.add('hide');
+ }
+ 
+ lastScrollTop = scrollTop <= 0 ? 0 : scrollTop;
+ });
+ 
+ // 点击返回顶部
+ backToTopButton.addEventListener('click', function() {
+ const scrollToTop = () => {
+ const position = window.pageYOffset || document.documentElement.scrollTop;
+ 
+ if (position > 0) {
+ window.requestAnimationFrame(scrollToTop);
+ window.scrollTo(0, position - Math.max(20, position / 10));
+ }
+ };
+ 
+ scrollToTop();
+ });
+ });
+ </script>
 </head>
 <body>
-    <!-- 导航菜单 -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="/index.html" class="logo">
-            <img src="/logo.png" width="250" height="50" alt="" />
-            </a>
-            <ul class="nav-links">
-                <li><a href="./"><i class="bi bi-browser-firefox"></i> 网站首页</a></li>
-                <li><a href="/blog.html"><i class="bi bi-reddit"></i> 个人博客</a></li>
-                <li><a href="/epic.html"><i class="bi bi-controller"></i> Epic限免</a></li>
-                <li><a href="/mp3.html"><i class="bi bi-earbuds"></i> 音乐试听</a></li>
-                <li><a href="/video.html"><i class="bi bi-camera-reels"></i> 电影推荐</a></li>
-                <li><a href="/tool.html"><i class="bi bi-tools"></i> 在线工具</a></li>
-                <li><a href="/ly.html" class="active"><i class="bi bi-easel2"></i> 春晚直播</a></li>
-                <li><a href="/ds.html"><i class="bi bi-cup-hot"></i> 赞助打赏</a></li>
-            </ul>
-            <div class="menu-toggle">
-                <i class="bi bi-filter-circle-fill"></i>
-            </div>
-        </div>
-    </nav>
+ <!-- 导航菜单 -->
+ <nav class="navbar">
+ <div class="nav-container">
+ <a href="/index.html" class="logo">
+ <img src="/logo.png" width="250" height="50" alt="" />
+ </a>
+ <ul class="nav-links">
+ <li><a href="./"> 网站首页</a></li>
+ <li><a href="/blog.html"> 个人博客</a></li>
+ <li><a href="/epic.html"> Epic限免</a></li>
+ <li><a href="/mp3.html"> 音乐试听</a></li>
+ <li><a href="/video.html"> 电影推荐</a></li>
+ <li><a href="/tool.html"> 在线工具</a></li>
+ <li><a href="/ly.html" class="active"> 春晚直播</a></li>
+ <li><a href="/ds.html"> 赞助打赏</a></li>
+ </ul>
+ <div class="menu-toggle">
+ ☰
+ </div>
+ </div>
+ </nav>
 
-    <!-- 内嵌浏览器 / 剧集播放 -->
-    <section class="embed-section">
-        <div class="embed-body">
-            <div class="embed-player-col">
-                <div class="embed-player-wrap">
-                    <div id="embedPlaceholder" class="embed-placeholder">请选择右侧剧集加载</div>
-                    <iframe id="embedFrame" style="display:none" referrerpolicy="no-referrer" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
-                </div>
-            </div>
-            <aside class="embed-episodes">
-                <div class="ep-title">🏮 历届春晚直播在线观看 - 林熙导航网</div>
-                <div id="embedEpGrid" class="embed-ep-grid"></div>
-            </aside>
-        </div>
-    </section>
+ <!-- 内嵌浏览器 / 剧集播放 -->
+ <section class="embed-section">
+ <div class="embed-body">
+ <div class="embed-player-col">
+ <div class="embed-player-wrap">
+ <div id="embedPlaceholder" class="embed-placeholder">请选择右侧剧集加载</div>
+ <iframe id="embedFrame" style="display:none" referrerpolicy="no-referrer" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+ </div>
+ </div>
+ <aside class="embed-episodes">
+ <div class="ep-title">🏮 历届春晚直播在线观看 - 林熙导航网</div>
+ <div id="embedEpGrid" class="embed-ep-grid"></div>
+ </aside>
+ </div>
+ </section>
 
-    <!-- 底部版权信息 -->
-    <footer>
-        <div class="copyright">
-            <p><i class="bi bi-cc-circle-fill"></i> <a href="./" target="_blank">林熙导航网 - 历届春晚在线看</a> 版权所有</p>
-            <p>本站提供的工具仅供学习交流使用，请勿用于商业用途</p>
-            <p><a href="/icp" target="_blank"><i class="bi bi-browser-firefox" style="color: #a79552;"></i> 萌ICP备10000000号-1</a></p>
-        </div>
-    </footer>
+ <!-- 底部版权信息 -->
+ <footer>
+ <div class="copyright">
+ <p> <a href="./" target="_blank">林熙导航网 - 历届春晚在线看</a> 版权所有</p>
+ <p>本站提供的工具仅供学习交流使用，请勿用于商业用途</p>
+ <p><a href="/icp" target="_blank"> 萌ICP备10000000号-1</a></p>
+ </div>
+ </footer>
 
-    <script type="text/javascript">
-    (function () {
-        // ===== 剧集配置：在此编辑你的剧集 =====
-        // name = 右侧按钮显示的文字；url = 点击后左侧内嵌浏览器加载的地址
-        // 注意：部分网站设置了 X-Frame-Options 会禁止被 iframe 嵌入（内嵌显示空白），
-        // 此时可改用该站的「嵌入播放页」地址，或用你自己的后端代理返回同源页面。
-        var EPISODE_CONFIG = {
-            defaultIndex: 0,   // 默认加载第几个剧集（0 = 第一个）
-            episodes: [
-                { name: '1987年春晚', url: 'https://txmov2.a.kwimgs.com/bs3/video-hls/5195746663405928031_hlsb.m3u8' },
-                { name: '1988年春晚', url: 'https://txmov2.a.kwimgs.com/bs3/video-hls/5216575810935394655_hlsb.m3u8' },
-                { name: '1989年春晚', url: 'https://txmov2.a.kwimgs.com/bs3/video-hls/5194620763762726260_hlsb.m3u8' },
-                { name: '1993年春晚', url: 'https://alimov2.a.kwimgs.com/upic/2023/01/13/22/BMjAyMzAxMTMyMjEwMDNfNDAzMDAxOTlfOTM1MTIzMzYwODJfMF8z_b_B647d10e431b4cc5e48e6c77347d69021.mp4' },
-                { name: '1994年春晚', url: 'https://alimov2.a.kwimgs.com/upic/2023/01/13/22/BMjAyMzAxMTMyMjEwMDNfNDAzMDAxOTlfOTM1MTIzMzYxMjNfMF8z_b_B3dde97f36273f04403d4dc5eec611a35.mp4' },
-                { name: '1995年春晚', url: 'https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQwNzVfMF8z_b_B811c0dec6b9a3d3074a18522c185010a.mp4' },
-                { name: '1996年春晚', url: 'https://alimov2.a.kwimgs.com/upic/2023/01/13/22/BMjAyMzAxMTMyMjEwMDNfNDAzMDAxOTlfOTM1MTIzMzYxNTJfMF8z_b_Bd841eae10ab1c9955ef55fbedfae6c45.mp4' },
-                { name: '2000年春晚', url: 'https://alimov2.a.kwimgs.com/upic/2023/01/13/21/BMjAyMzAxMTMyMTE4MzRfNDAzMDAxOTlfOTM1MDY4ODIxMTNfMF8z_b_Bdddf4e7ef0ff6cfd477857bb40e78419.mp4' },
-                { name: '2001年春晚', url: 'https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQyMDFfMF8z_b_B70592cb7c4054e9cabb675e849bbf4bd.mp4' },
-                { name: '2002年春晚', url: 'https://alimov2.a.kwimgs.com/upic/2023/01/13/21/BMjAyMzAxMTMyMTE4MzRfNDAzMDAxOTlfOTM1MDY4ODIxNDdfMF8z_b_Ba6271d10b7e6cfae83759033a091f257.mp4' },
-                { name: '2003年春晚', url: 'https://alimov2.a.kwimgs.com/upic/2023/01/14/23/BMjAyMzAxMTQyMzQxNDdfNDAzMDAxOTlfOTM2MTU0MTk1NDFfMF8z_b_B182749d2cd2ea9323639254af385f24b.mp4' },
-                { name: '2004年春晚', url: 'https://alimov2.a.kwimgs.com/upic/2023/01/13/21/BMjAyMzAxMTMyMTE4MzRfNDAzMDAxOTlfOTM1MDY4ODIxOTVfMF8z_b_B86c4430b82ff5a7f4e8132f6ee558536.mp4' },
-                { name: '2005年春晚', url: 'https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQyMzhfMF8z_b_B35ad7cc86aec8fc9e5ddfb31fc7bed63.mp4' },
-                { name: '2006年春晚', url: 'https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQyNzlfMF8z_b_Bbc3703fc331dc994c50859c19aad28ff.mp4' },
-                { name: '2007年春晚', url: 'https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQzMjNfMF8z_b_B00b069c7899976459ceeaa99353dfefe.mp4' },
-                { name: '2009年春晚', url: 'https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQzOTBfMF8z_b_B29a36a85e0277f6c2a1f033ef7c10708.mp4' },
-                { name: '2010年春晚', url: 'https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQ0MjlfMF8z_b_B8818807a00eed329a69fb494f405bd43.mp4' },
-                { name: '2013年春晚', url: 'https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQ1NjNfMF8z_b_B4fea55408dca4471a68a963ae096be59.mp4' },
-                { name: '2014年春晚', url: 'https://alimov2.a.kwimgs.com/upic/2023/01/06/16/BMjAyMzAxMDYxNjMxMTNfNDAzMDAxOTlfOTI4OTY2ODAzNjlfMF8z_b_Bdee65c77f9e7b2120a185c919dad81d2.mp4' },
-                { name: '2018年春晚', url: 'https://alimov2.a.kwimgs.com/upic/2023/01/06/16/BMjAyMzAxMDYxNjMxMTRfNDAzMDAxOTlfOTI4OTY2ODE2MTBfMF8z_b_B11a778e34390a21de42d407e94f45b91.mp4' },
-                { name: '2024年春晚', url: 'https://p2.bdstatic.com/rtmp.liveshow.lss-user.baidubce.com/live/stream_bduid_6488563992_8982723413/merged_1707497046297_88536_25144_41936.m3u8' },
-                { name: '2025年春晚', url: 'https://svip.high24-playback.com/20250129/17159_7bca93c4/2000k/hls/mixed.m3u8' }
-            ]
-        };
+ <script type="text/javascript">
+ (function () {
+ // ===== 剧集配置：在此编辑你的剧集 =====
+ // name = 右侧按钮显示的文字；url = 点击后左侧内嵌浏览器加载的地址
+ // 注意：部分网站设置了 X-Frame-Options 会禁止被 iframe 嵌入（内嵌显示空白），
+ // 此时可改用该站的「嵌入播放页」地址，或用你自己的后端代理返回同源页面。
+ var EPISODE_CONFIG = {
+ defaultIndex: 0, // 默认加载第几个剧集（0 = 第一个）
+ episodes: [
+ { name: '1987年春晚', url: 'https://txmov2.a.kwimgs.com/bs3/video-hls/5195746663405928031_hlsb.m3u8' },
+ { name: '1988年春晚', url: 'https://txmov2.a.kwimgs.com/bs3/video-hls/5216575810935394655_hlsb.m3u8' },
+ { name: '1989年春晚', url: 'https://txmov2.a.kwimgs.com/bs3/video-hls/5194620763762726260_hlsb.m3u8' },
+ { name: '1993年春晚', url: 'https://alimov2.a.kwimgs.com/upic/2023/01/13/22/BMjAyMzAxMTC6ZYfhyypX7QR23UTd7KNcEo9njw6N8K6wODJfMF8z_b_B647d10e431b4cc5e48e6c77347d69021.mp4' },
+ { name: '1994年春晚', url: 'https://alimov2.a.kwimgs.com/upic/2023/01/13/22/BMjAyMzAxMTC6ZYfhyypX7QR23UTd7KNcEo9njw6N8K6xMjNfMF8z_b_B3dde97f36273f04403d4dc5eec611a35.mp4' },
+ { name: '1995年春晚', url: 'https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQwNzVfMF8z_b_B811c0dec6b9a3d3074a18522c185010a.mp4' },
+ { name: '1996年春晚', url: 'https://alimov2.a.kwimgs.com/upic/2023/01/13/22/BMjAyMzAxMTC6ZYfhyypX7QR23UTd7KNcEo9njw6N8K6xNTJfMF8z_b_Bd841eae10ab1c9955ef55fbedfae6c45.mp4' },
+ { name: '2000年春晚', url: 'https://alimov2.a.kwimgs.com/upic/2023/01/13/21/BMjAyMzAxMTC6ZYfhyypX7QR23UTd7KNcEo9njw6N8K6xMTNfMF8z_b_Bdddf4e7ef0ff6cfd477857bb40e78419.mp4' },
+ { name: '2001年春晚', url: 'https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQyMDFfMF8z_b_B70592cb7c4054e9cabb675e849bbf4bd.mp4' },
+ { name: '2002年春晚', url: 'https://alimov2.a.kwimgs.com/upic/2023/01/13/21/BMjAyMzAxMTC6ZYfhyypX7QR23UTd7KNcEo9njw6N8K6xNDdfMF8z_b_Ba6271d10b7e6cfae83759033a091f257.mp4' },
+ { name: '2003年春晚', url: 'https://alimov2.a.kwimgs.com/upic/2023/01/14/23/BMjAyMzAxMTQyMzQxNDdfNDAzMDAxOTlfOTM2MTU0MTk1NDFfMF8z_b_B182749d2cd2ea9323639254af385f24b.mp4' },
+ { name: '2004年春晚', url: 'https://alimov2.a.kwimgs.com/upic/2023/01/13/21/BMjAyMzAxMTC6ZYfhyypX7QR23UTd7KNcEo9njw6N8K6xOTVfMF8z_b_B86c4430b82ff5a7f4e8132f6ee558536.mp4' },
+ { name: '2005年春晚', url: 'https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQyMzhfMF8z_b_B35ad7cc86aec8fc9e5ddfb31fc7bed63.mp4' },
+ { name: '2006年春晚', url: 'https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQyNzlfMF8z_b_Bbc3703fc331dc994c50859c19aad28ff.mp4' },
+ { name: '2007年春晚', url: 'https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQzMjNfMF8z_b_B00b069c7899976459ceeaa99353dfefe.mp4' },
+ { name: '2009年春晚', url: 'https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQzOTBfMF8z_b_B29a36a85e0277f6c2a1f033ef7c10708.mp4' },
+ { name: '2010年春晚', url: 'https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQ0MjlfMF8z_b_B8818807a00eed329a69fb494f405bd43.mp4' },
+ { name: '2013年春晚', url: 'https://alimov2.a.kwimgs.com/upic/2023/01/13/20/BMjAyMzAxMTMyMDA5MjJfNDAzMDAxOTlfOTM0OTkwNDQ1NjNfMF8z_b_B4fea55408dca4471a68a963ae096be59.mp4' },
+ { name: '2014年春晚', url: 'https://alimov2.a.kwimgs.com/upic/2023/01/06/16/BMjAyMzAxMDYxNjMxMTC6ZYfhyypX7QR23UTd7KNcEo9njw6N8K6z_b_Bdee65c77f9e7b2120a185c919dad81d2.mp4' },
+ { name: '2018年春晚', url: 'https://alimov2.a.kwimgs.com/upic/2023/01/06/16/BMjAyMzAxMDYxNjMxMTC6ZYfhyypX7QR23UTd7KNcEo9njw6N8K6z_b_B11a778e34390a21de42d407e94f45b91.mp4' },
+ { name: '2024年春晚', url: 'https://p2.bdstatic.com/rtmp.liveshow.lss-user.baidubce.com/live/stream_bduid_6488563992_8982723413/merged_1707497046297_88536_25144_41936.m3u8' },
+ { name: '2025年春晚', url: 'https://svip.high24-playback.com/20250129/17159_7bca93c4/2000k/hls/mixed.m3u8' }
+ ]
+ };
 
-        var frame = document.getElementById('embedFrame');
-        var placeholder = document.getElementById('embedPlaceholder');
-        var grid = document.getElementById('embedEpGrid');
+ var frame = document.getElementById('embedFrame');
+ var placeholder = document.getElementById('embedPlaceholder');
+ var grid = document.getElementById('embedEpGrid');
 
-        function load(url) {
-            if (!url) return;
-            frame.src = url;
-            frame.style.display = 'block';
-            placeholder.style.display = 'none';
-        }
+ function load(url) {
+ if (!url) return;
+ frame.src = url;
+ frame.style.display = 'block';
+ placeholder.style.display = 'none';
+ }
 
-        function selectEp(ep, btn) {
-            load(ep.url);
-            var btns = grid.querySelectorAll('.embed-ep');
-            for (var i = 0; i < btns.length; i++) btns[i].classList.remove('active');
-            if (btn) btn.classList.add('active');
-        }
+ function selectEp(ep, btn) {
+ load(ep.url);
+ var btns = grid.querySelectorAll('.embed-ep');
+ for (var i = 0; i < btns.length; i++) btns[i].classList.remove('active');
+ if (btn) btn.classList.add('active');
+ }
 
-        EPISODE_CONFIG.episodes.forEach(function (ep) {
-            var b = document.createElement('button');
-            b.type = 'button';
-            b.className = 'embed-ep';
-            b.textContent = ep.name;
-            b.addEventListener('click', function () { selectEp(ep, b); });
-            grid.appendChild(b);
-        });
+ EPISODE_CONFIG.episodes.forEach(function (ep) {
+ var b = document.createElement('button');
+ b.type = 'button';
+ b.className = 'embed-ep';
+ b.textContent = ep.name;
+ b.addEventListener('click', function () { selectEp(ep, b); });
+ grid.appendChild(b);
+ });
 
-        // 默认加载第一个（或指定索引）剧集
-        var di = EPISODE_CONFIG.defaultIndex || 0;
-        var all = grid.querySelectorAll('.embed-ep');
-        if (EPISODE_CONFIG.episodes[di] && all[di]) {
-            load(EPISODE_CONFIG.episodes[di].url);
-            all[di].classList.add('active');
-        }
-    })();
-    </script>
+ // 默认加载第一个（或指定索引）剧集
+ var di = EPISODE_CONFIG.defaultIndex || 0;
+ var all = grid.querySelectorAll('.embed-ep');
+ if (EPISODE_CONFIG.episodes[di] && all[di]) {
+ load(EPISODE_CONFIG.episodes[di].url);
+ all[di].classList.add('active');
+ }
+ })();
+ </script>
 
 </body>
 </html>
