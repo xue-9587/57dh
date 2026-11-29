@@ -2,724 +2,735 @@
 <html lang="zh-CN">
 
 <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="Keywords" content="林熙导航网,Epic限免游戏,在线工具，林熙资源网，林熙blog"/>
-    <meta name="description" content="林熙导航网，免费收录实用网址大全！"/>
-    <title>⎛⎝ 林熙导航网 ⎠⎞ - Epic限免游戏</title>
-    <link href="/favicon.ico" rel="icon">
-    <body oncontextmenu=self.event.returnValue=false>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
-    <style>
+ <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <meta name="Keywords" content="林熙导航网,Epic限免游戏,在线工具，林熙资源网，林熙blog"/>
+ <meta name="description" content="Epic限免游戏，免费实时获取Epic限免游戏动态！"/>
+ <title>⎛⎝ 林熙导航网 ⎠⎞ - Epic限免游戏</title>
+ <link href="/favicon.ico" rel="icon">
+ <body oncontextmenu=self.event.returnValue=false>
+ <style>
+ @font-face {
+  font-family: "乐米柔和圆体";
+  src: url("https://57dh.sylu.cc/%E4%B9%90%E7%B1%B3%E6%B2%90%E5%92%8C%E5%9C%86%E4%BD%93.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap; /* 字体没加载完先用系统字体，避免空白文字 */
+}
+
+/* 全局全部网页使用该字体，保留兜底系统字体 */
+* {
+  font-family: "乐米柔和圆体", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+}
 @font-face {
-    font-family: 'MyCustomFont';
-    src:url('/kl.ttf') format('truetype');
-    font-weight: normal;
-    font-style: normal;
+ font-family: 'MyCustomFont';
+ src:url('/kl.ttf') format('truetype');
+ font-weight: normal;
+ font-style: normal;
 }
 
 * {
-    font-family: 'MyCustomFont', sans-serif;
+ font-family: 'MyCustomFont', sans-serif;
 }
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-        
-        /* 暗色拟态核心背景：深灰基调，统一暗色拟态视觉基础 */
-        body {
-            background: #2b2f36;
-            color: #c8cdd6;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            min-height: 100vh;
-            padding: 0;
-            line-height: 1.6;
-            scroll-behavior: smooth;
-            display: flex;
-            flex-direction: column;
-            overflow-x: hidden;
-        }
-        
-        /* 导航菜单样式 - 新拟态 */
-        .navbar {
-            background: #2d3139;
-            padding: 0 20px;
-            position: relative;
-            z-index: 100;
-            box-shadow: 
-                8px 8px 16px #1f2228,
-                -8px -8px 16px #3b4049;
-            border-radius: 0 0 20px 20px;
-        }
-        
-        .nav-container {
-            max-width: 1600px;
-            margin: 0 auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            height: 70px;
-        }
-        
-        .logo {
-            color: #cbd2dc;
-            font-size: 1.5rem;
-            font-weight: bold;
-            text-decoration: none;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-        
-        .logo i {
-            color: #8b95a3;
-        }
-        
-        .nav-links {
-            display: flex;
-            list-style: none;
-            gap: 30px;
-        }
-        
-        .nav-links a {
-            color: #aeb6c2;
-            text-decoration: none;
-            font-size: 1rem;
-            transition: all 0.3s ease;
-            padding: 8px 15px;
-            border-radius: 10px;
-            position: relative;
-        }
-        
-        .nav-links a:hover {
-            color: #4299e1;
-            box-shadow: 
-                inset 4px 4px 8px #1f2228,
-                inset -4px -4px 8px #3b4049;
-        }
-        
-        .nav-links a.active {
-            color: #4299e1;
-            box-shadow: 
-                inset 4px 4px 8px #1f2228,
-                inset -4px -4px 8px #3b4049;
-        }
-        
-        /* 汉堡菜单按钮 - 新拟态 
-           修复：电脑端默认隐藏，移动端显示 */
-        .menu-toggle {
-            cursor: pointer;
-            font-size: 1.5rem;
-            color: #aeb6c2;
-            width: 45px;
-            height: 45px;
-            border-radius: 50%;
-            display: none; /* 电脑端默认隐藏 */
-            align-items: center;
-            justify-content: center;
-            box-shadow: 
-                4px 4px 8px #1f2228,
-                -4px -4px 8px #3b4049;
-        }
-        
-        .container {
-            max-width: 1600px;
-            margin: 0 auto;
-            padding: 20px 20px;
-            width: 100%;
-        }
-        
-        /* 网址分类说明 - 暗色拟态卡片 */
-        .url-category-info {
-            background: #2b2f36;
-            border-radius: 12px;
-            padding: 15px 20px;
-            margin-bottom: 10px;
-            width: 100%;
-            /* 暗色拟态外阴影 */
-            box-shadow: 6px 6px 12px rgba(0, 0, 0, 0.55),
-                        -6px -6px 12px rgba(255, 255, 255, 0.05);
-        }
-        
-        .url-category-info h2 {
-            color: #eef1f6;
-            margin-bottom: 8px;
-            font-size: 1.3rem;
-            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.6);
-        }
-        
-        .url-category-info p {
-            color: #8b92a0;
-            margin-bottom: 0;
-        }
-        
-        /* 网址按钮区域 - 暗色拟态 */
-        .url-buttons {
-            margin: 10px auto 15px;
-            padding: 15px 20px;
-            max-width: 100%;
-            width: 100%;
-            background: #2b2f36;
-            border-radius: 12px;
-            box-shadow: 6px 6px 12px rgba(0, 0, 0, 0.55),
-                        -6px -6px 12px rgba(255, 255, 255, 0.05);
-        }
-        
-        .url-grid {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr); /* 网页端固定4列 */
-            gap: 15px;
-            width: 100%;
-        }
-        
-        /* 暗色拟态按钮核心样式 */
-        .url-button {
-            display: inline-block;
-            background: #2b2f36;
-            border-radius: 10px;
-            color: #c8cdd6;
-            padding: 12px 15px;
-            text-decoration: none;
-            font-size: 1rem;
-            font-weight: 500;
-            text-align: center;
-            /* 暗色拟态外阴影 */
-            box-shadow: 4px 4px 9px rgba(0, 0, 0, 0.55),
-                        -4px -4px 9px rgba(255, 255, 255, 0.05);
-            transition: all 0.3s ease;
-            width: 100%;
-            border: none;
-        }
-        
-        .url-button:hover {
-            /* 暗色拟态按压效果（内阴影） */
-            box-shadow: inset 4px 4px 9px rgba(0, 0, 0, 0.55),
-                        inset -4px -4px 9px rgba(255, 255, 255, 0.05);
-            color: #eef1f6;
-            transform: translateY(0); /* 取消原有位移，适配拟态风格 */
-        }
-        
-        /* 返回顶部按钮 - 暗色拟态 */
-        .back-to-top {
-            position: fixed;
-            bottom: 30px;
-            right: 30px;
-            background: #2b2f36;
-            color: #c8cdd6;
-            width: 50px;
-            height: 50px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.5rem;
-            /* 暗色拟态外阴影 */
-            box-shadow: 5px 5px 11px rgba(0, 0, 0, 0.55),
-                        -5px -5px 11px rgba(255, 255, 255, 0.05);
-            cursor: pointer;
-            opacity: 0;
-            visibility: hidden;
-            transition: all 0.3s ease;
-            z-index: 99;
-            border: none;
-        }
-        
-        .back-to-top.show {
-            opacity: 1;
-            visibility: visible;
-        }
-        
-        .back-to-top.hide {
-            opacity: 0;
-            visibility: hidden;
-        }
-        
-        .back-to-top:hover {
-            /* 暗色拟态按压 */
-            box-shadow: inset 5px 5px 11px rgba(0, 0, 0, 0.55),
-                        inset -5px -5px 11px rgba(255, 255, 255, 0.05);
-            color: #eef1f6;
-            transform: translateY(0);
-        }
-        
-        /* 底部版权信息 - 暗色拟态 */
-        footer {
-            background: #2b2f36;
-            margin-top: auto;
-            padding: 20px 0;
-            /* 暗色拟态上阴影 */
-            box-shadow: 0 -5px 10px rgba(0, 0, 0, 0.35);
-        }
-        
-        .copyright {
-            max-width: 1600px;
-            margin: 0 auto;
-            padding: 0 20px;
-            text-align: center;
-            color: #8b92a0;
-            font-size: 0.9rem;
-        }
-        
-        .copyright p {
-            margin: 5px 0;
-        }
-        
-        .copyright a {
-            color: #c8cdd6;
-            text-decoration: none;
-            transition: all 0.3s ease;
-            padding: 4px 8px;
-            border-radius: 4px;
-            box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.55),
-                        -2px -2px 4px rgba(255, 255, 255, 0.05);
-        }
-        
-        .copyright a:hover {
-            color: #eef1f6;
-            box-shadow: inset 2px 2px 4px rgba(0, 0, 0, 0.55),
-                        inset -2px -2px 4px rgba(255, 255, 255, 0.05);
-            text-decoration: none;
-        }
-        
-        /* 最新限免游戏 - 暗色拟态 */
-        .free-games-section {
-            max-width: 1600px;
-            margin: 20px auto;
-            padding: 0 20px;
-            width: 100%;
-        }
+ * {
+ box-sizing: border-box;
+ margin: 0;
+ padding: 0;
+ }
+ 
+ /* 暗色拟态核心背景：深灰基调，统一暗色拟态视觉基础 */
+ body {
+ background: #2b2f36;
+ color: #c8cdd6;
+ font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ min-height: 100vh;
+ padding: 0;
+ line-height: 1.6;
+ scroll-behavior: smooth;
+ display: flex;
+ flex-direction: column;
+ overflow-x: hidden;
+ }
+ 
+ /* 导航菜单样式 - 新拟态 */
+ .navbar {
+ background: #2d3139;
+ padding: 0 20px;
+ position: relative;
+ z-index: 100;
+ box-shadow: 
+ 8px 8px 16px #1f2228,
+ -8px -8px 16px #3b4049;
+ border-radius: 0 0 20px 20px;
+ }
+ 
+ .nav-container {
+ max-width: 1600px;
+ margin: 0 auto;
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ height: 70px;
+ }
+ 
+ .logo {
+ color: #cbd2dc;
+ font-size: 1.5rem;
+ font-weight: bold;
+ text-decoration: none;
+ display: flex;
+ align-items: center;
+ gap: 10px;
+ }
+ 
+ .logo i {
+ color: #8b95a3;
+ }
+ 
+ .nav-links {
+ display: flex;
+ list-style: none;
+ gap: 30px;
+ }
+ 
+ .nav-links a {
+ color: #aeb6c2;
+ text-decoration: none;
+ font-size: 1rem;
+ transition: all 0.3s ease;
+ padding: 8px 15px;
+ border-radius: 10px;
+ position: relative;
+ }
+ 
+ .nav-links a:hover {
+ color: #4299e1;
+ box-shadow: 
+ inset 4px 4px 8px #1f2228,
+ inset -4px -4px 8px #3b4049;
+ }
+ 
+ .nav-links a.active {
+ color: #4299e1;
+ box-shadow: 
+ inset 4px 4px 8px #1f2228,
+ inset -4px -4px 8px #3b4049;
+ }
+ 
+ /* 汉堡菜单按钮 - 新拟态 
+ 修复：电脑端默认隐藏，移动端显示 */
+ .menu-toggle {
+ cursor: pointer;
+ font-size: 1.5rem;
+ color: #aeb6c2;
+ width: 45px;
+ height: 45px;
+ border-radius: 50%;
+ display: none; /* 电脑端默认隐藏 */
+ align-items: center;
+ justify-content: center;
+ box-shadow: 
+ 4px 4px 8px #1f2228,
+ -4px -4px 8px #3b4049;
+ }
+ 
+ .container {
+ max-width: 1600px;
+ margin: 0 auto;
+ padding: 20px 20px;
+ width: 100%;
+ }
+ 
+ /* 网址分类说明 - 暗色拟态卡片 */
+ .url-category-info {
+ background: #2b2f36;
+ border-radius: 12px;
+ padding: 15px 20px;
+ margin-bottom: 10px;
+ width: 100%;
+ /* 暗色拟态外阴影 */
+ box-shadow: 6px 6px 12px rgba(0, 0, 0, 0.55),
+ -6px -6px 12px rgba(255, 255, 255, 0.05);
+ }
+ 
+ .url-category-info h2 {
+ color: #eef1f6;
+ margin-bottom: 8px;
+ font-size: 1.3rem;
+ text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.6);
+ }
+ 
+ .url-category-info p {
+ color: #8b92a0;
+ margin-bottom: 0;
+ }
+ 
+ /* 网址按钮区域 - 暗色拟态 */
+ .url-buttons {
+ margin: 10px auto 15px;
+ padding: 15px 20px;
+ max-width: 100%;
+ width: 100%;
+ background: #2b2f36;
+ border-radius: 12px;
+ box-shadow: 6px 6px 12px rgba(0, 0, 0, 0.55),
+ -6px -6px 12px rgba(255, 255, 255, 0.05);
+ }
+ 
+ .url-grid {
+ display: grid;
+ grid-template-columns: repeat(4, 1fr); /* 网页端固定4列 */
+ gap: 15px;
+ width: 100%;
+ }
+ 
+ /* 暗色拟态按钮核心样式 */
+ .url-button {
+ display: inline-block;
+ background: #2b2f36;
+ border-radius: 10px;
+ color: #c8cdd6;
+ padding: 12px 15px;
+ text-decoration: none;
+ font-size: 1rem;
+ font-weight: 500;
+ text-align: center;
+ /* 暗色拟态外阴影 */
+ box-shadow: 4px 4px 9px rgba(0, 0, 0, 0.55),
+ -4px -4px 9px rgba(255, 255, 255, 0.05);
+ transition: all 0.3s ease;
+ width: 100%;
+ border: none;
+ }
+ 
+ .url-button:hover {
+ /* 暗色拟态按压效果（内阴影） */
+ box-shadow: inset 4px 4px 9px rgba(0, 0, 0, 0.55),
+ inset -4px -4px 9px rgba(255, 255, 255, 0.05);
+ color: #eef1f6;
+ transform: translateY(0); /* 取消原有位移，适配拟态风格 */
+ }
+ 
+ /* 返回顶部按钮 - 暗色拟态 */
+ .back-to-top {
+ position: fixed;
+ bottom: 30px;
+ right: 30px;
+ background: #2b2f36;
+ color: #c8cdd6;
+ width: 50px;
+ height: 50px;
+ border-radius: 50%;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ font-size: 1.5rem;
+ /* 暗色拟态外阴影 */
+ box-shadow: 5px 5px 11px rgba(0, 0, 0, 0.55),
+ -5px -5px 11px rgba(255, 255, 255, 0.05);
+ cursor: pointer;
+ opacity: 0;
+ visibility: hidden;
+ transition: all 0.3s ease;
+ z-index: 99;
+ border: none;
+ }
+ 
+ .back-to-top.show {
+ opacity: 1;
+ visibility: visible;
+ }
+ 
+ .back-to-top.hide {
+ opacity: 0;
+ visibility: hidden;
+ }
+ 
+ .back-to-top:hover {
+ /* 暗色拟态按压 */
+ box-shadow: inset 5px 5px 11px rgba(0, 0, 0, 0.55),
+ inset -5px -5px 11px rgba(255, 255, 255, 0.05);
+ color: #eef1f6;
+ transform: translateY(0);
+ }
+ 
+ /* 底部版权信息 - 暗色拟态 */
+ footer {
+ background: #2b2f36;
+ margin-top: auto;
+ padding: 20px 0;
+ /* 暗色拟态上阴影 */
+ box-shadow: 0 -5px 10px rgba(0, 0, 0, 0.35);
+ }
+ 
+ .copyright {
+ max-width: 1600px;
+ margin: 0 auto;
+ padding: 0 20px;
+ text-align: center;
+ color: #8b92a0;
+ font-size: 0.9rem;
+ }
+ 
+ .copyright p {
+ margin: 5px 0;
+ }
+ 
+ .copyright a {
+ color: #c8cdd6;
+ text-decoration: none;
+ transition: all 0.3s ease;
+ padding: 4px 8px;
+ border-radius: 4px;
+ box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.55),
+ -2px -2px 4px rgba(255, 255, 255, 0.05);
+ }
+ 
+ .copyright a:hover {
+ color: #eef1f6;
+ box-shadow: inset 2px 2px 4px rgba(0, 0, 0, 0.55),
+ inset -2px -2px 4px rgba(255, 255, 255, 0.05);
+ text-decoration: none;
+ }
+ 
+ /* 最新限免游戏 - 暗色拟态 */
+ .free-games-section {
+ max-width: 1600px;
+ margin: 20px auto;
+ padding: 0 20px;
+ width: 100%;
+ }
 
-        .free-games-card {
-            background: #2b2f36;
-            border-radius: 16px;
-            padding: 24px 28px;
-            width: 100%;
-            box-shadow: 8px 8px 16px rgba(0, 0, 0, 0.55),
-                        -8px -8px 16px rgba(255, 255, 255, 0.05);
-        }
+ .free-games-card {
+ background: #2b2f36;
+ border-radius: 16px;
+ padding: 24px 28px;
+ width: 100%;
+ box-shadow: 8px 8px 16px rgba(0, 0, 0, 0.55),
+ -8px -8px 16px rgba(255, 255, 255, 0.05);
+ }
 
-        .free-games-head {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            flex-wrap: wrap;
-            gap: 10px;
-            margin-bottom: 18px;
-        }
+ .free-games-head {
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ flex-wrap: wrap;
+ gap: 10px;
+ margin-bottom: 18px;
+ }
 
-        .free-games-title {
-            color: #eef1f6;
-            font-size: 1.35rem;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.6);
-        }
+ .free-games-title {
+ color: #eef1f6;
+ font-size: 1.35rem;
+ display: flex;
+ align-items: center;
+ gap: 10px;
+ text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.6);
+ }
 
-        .free-games-title i {
-            color: #5fd6d6;
-        }
+ .free-games-title i {
+ color: #5fd6d6;
+ }
 
-        .free-games-refresh {
-            background: #2b2f36;
-            color: #c8cdd6;
-            border: none;
-            border-radius: 10px;
-            padding: 8px 16px;
-            font-size: 0.9rem;
-            cursor: pointer;
-            display: flex;
-            align-items: center;
-            gap: 6px;
-            transition: all 0.3s ease;
-            box-shadow: 4px 4px 9px rgba(0, 0, 0, 0.55),
-                        -4px -4px 9px rgba(255, 255, 255, 0.05);
-        }
+ .free-games-refresh {
+ background: #2b2f36;
+ color: #c8cdd6;
+ border: none;
+ border-radius: 10px;
+ padding: 8px 16px;
+ font-size: 0.9rem;
+ cursor: pointer;
+ display: flex;
+ align-items: center;
+ gap: 6px;
+ transition: all 0.3s ease;
+ box-shadow: 4px 4px 9px rgba(0, 0, 0, 0.55),
+ -4px -4px 9px rgba(255, 255, 255, 0.05);
+ }
 
-        .free-games-refresh:hover {
-            color: #eef1f6;
-            box-shadow: inset 4px 4px 9px rgba(0, 0, 0, 0.55),
-                        inset -4px -4px 9px rgba(255, 255, 255, 0.05);
-        }
+ .free-games-refresh:hover {
+ color: #eef1f6;
+ box-shadow: inset 4px 4px 9px rgba(0, 0, 0, 0.55),
+ inset -4px -4px 9px rgba(255, 255, 255, 0.05);
+ }
 
-        .free-games-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 18px;
-        }
+ .free-games-grid {
+ display: grid;
+ grid-template-columns: repeat(3, 1fr);
+ gap: 18px;
+ }
 
-        .fg-item {
-            background: #2b2f36;
-            border-radius: 12px;
-            overflow: hidden;
-            display: flex;
-            flex-direction: column;
-            box-shadow: 5px 5px 11px rgba(0, 0, 0, 0.55),
-                        -5px -5px 11px rgba(255, 255, 255, 0.05);
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
+ .fg-item {
+ background: #2b2f36;
+ border-radius: 12px;
+ overflow: hidden;
+ display: flex;
+ flex-direction: column;
+ box-shadow: 5px 5px 11px rgba(0, 0, 0, 0.55),
+ -5px -5px 11px rgba(255, 255, 255, 0.05);
+ transition: transform 0.3s ease, box-shadow 0.3s ease;
+ }
 
-        .fg-item:hover {
-            transform: translateY(-3px);
-            box-shadow: 7px 7px 15px rgba(0, 0, 0, 0.6),
-                        -7px -7px 15px rgba(255, 255, 255, 0.06);
-        }
+ .fg-item:hover {
+ transform: translateY(-3px);
+ box-shadow: 7px 7px 15px rgba(0, 0, 0, 0.6),
+ -7px -7px 15px rgba(255, 255, 255, 0.06);
+ }
 
-        .fg-cover {
-            width: 100%;
-            aspect-ratio: 16 / 9;
-            background: #1f2329;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            overflow: hidden;
-        }
+ .fg-cover {
+ width: 100%;
+ aspect-ratio: 16 / 9;
+ background: #1f2329;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ overflow: hidden;
+ }
 
-        .fg-cover img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            display: block;
-        }
+ .fg-cover img {
+ width: 100%;
+ height: 100%;
+ object-fit: cover;
+ display: block;
+ }
 
-        .fg-cover .fg-noimg {
-            color: #5b626e;
-            font-size: 0.85rem;
-        }
+ .fg-cover .fg-noimg {
+ color: #5b626e;
+ font-size: 0.85rem;
+ }
 
-        .fg-info {
-            padding: 14px 16px 16px;
-            display: flex;
-            flex-direction: column;
-            gap: 8px;
-            flex: 1;
-        }
+ .fg-info {
+ padding: 14px 16px 16px;
+ display: flex;
+ flex-direction: column;
+ gap: 8px;
+ flex: 1;
+ }
 
-        .fg-title {
-            color: #eef1f6;
-            font-size: 1.02rem;
-            font-weight: 600;
-            line-height: 1.35;
-            display: -webkit-box;
-            -webkit-line-clamp: 2;
-            -webkit-box-orient: vertical;
-            overflow: hidden;
-        }
+ .fg-title {
+ color: #eef1f6;
+ font-size: 1.02rem;
+ font-weight: 600;
+ line-height: 1.35;
+ display: -webkit-box;
+ -webkit-line-clamp: 2;
+ -webkit-box-orient: vertical;
+ overflow: hidden;
+ }
 
-        .fg-period {
-            color: #8b92a0;
-            font-size: 0.82rem;
-            line-height: 1.4;
-        }
+ .fg-period {
+ color: #8b92a0;
+ font-size: 0.82rem;
+ line-height: 1.4;
+ }
 
-        .fg-bottom {
-            margin-top: auto;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 10px;
-        }
+ .fg-bottom {
+ margin-top: auto;
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ gap: 10px;
+ }
 
-        .fg-badge {
-            font-size: 0.78rem;
-            padding: 4px 10px;
-            border-radius: 20px;
-            font-weight: 600;
-        }
+ .fg-badge {
+ font-size: 0.78rem;
+ padding: 4px 10px;
+ border-radius: 20px;
+ font-weight: 600;
+ }
 
-        .fg-badge.free {
-            color: #4cd964;
-            background: rgba(76, 217, 100, 0.12);
-            box-shadow: inset 2px 2px 5px rgba(0, 0, 0, 0.45),
-                        inset -2px -2px 5px rgba(255, 255, 255, 0.05);
-        }
+ .fg-badge.free {
+ color: #4cd964;
+ background: rgba(76, 217, 100, 0.12);
+ box-shadow: inset 2px 2px 5px rgba(0, 0, 0, 0.45),
+ inset -2px -2px 5px rgba(255, 255, 255, 0.05);
+ }
 
-        .fg-badge.soon {
-            color: #a86ad4;
-            background: rgba(168, 106, 212, 0.12);
-            box-shadow: inset 2px 2px 5px rgba(0, 0, 0, 0.45),
-                        inset -2px -2px 5px rgba(255, 255, 255, 0.05);
-        }
+ .fg-badge.soon {
+ color: #a86ad4;
+ background: rgba(168, 106, 212, 0.12);
+ box-shadow: inset 2px 2px 5px rgba(0, 0, 0, 0.45),
+ inset -2px -2px 5px rgba(255, 255, 255, 0.05);
+ }
 
-        .fg-link {
-            color: #eef1f6;
-            text-decoration: none;
-            font-size: 0.88rem;
-            font-weight: 600;
-            padding: 7px 16px;
-            border-radius: 10px;
-            background: linear-gradient(#2b2f36, #2b2f36) padding-box,
-                        linear-gradient(135deg, #a86ad4, #5fd6d6) border-box;
-            border: 2px solid transparent;
-            transition: all 0.3s ease;
-            box-shadow: 3px 3px 7px rgba(0, 0, 0, 0.55),
-                        -3px -3px 7px rgba(255, 255, 255, 0.05);
-        }
+ .fg-link {
+ color: #eef1f6;
+ text-decoration: none;
+ font-size: 0.88rem;
+ font-weight: 600;
+ padding: 7px 16px;
+ border-radius: 10px;
+ background: linear-gradient(#2b2f36, #2b2f36) padding-box,
+ linear-gradient(135deg, #a86ad4, #5fd6d6) border-box;
+ border: 2px solid transparent;
+ transition: all 0.3s ease;
+ box-shadow: 3px 3px 7px rgba(0, 0, 0, 0.55),
+ -3px -3px 7px rgba(255, 255, 255, 0.05);
+ }
 
-        .fg-link:hover {
-            box-shadow: 0 0 14px rgba(95, 214, 214, 0.4),
-                        inset 3px 3px 7px rgba(0, 0, 0, 0.55),
-                        inset -3px -3px 7px rgba(255, 255, 255, 0.05);
-        }
+ .fg-link:hover {
+ box-shadow: 0 0 14px rgba(95, 214, 214, 0.4),
+ inset 3px 3px 7px rgba(0, 0, 0, 0.55),
+ inset -3px -3px 7px rgba(255, 255, 255, 0.05);
+ }
 
-        .fg-loading,
-        .fg-error {
-            color: #8b92a0;
-            font-size: 0.95rem;
-            text-align: center;
-            padding: 30px 10px;
-            width: 100%;
-        }
+ .fg-loading,
+ .fg-error {
+ color: #8b92a0;
+ font-size: 0.95rem;
+ text-align: center;
+ padding: 30px 10px;
+ width: 100%;
+ }
 
-        .fg-error {
-            color: #e07a7a;
-        }
+ .fg-error {
+ color: #e07a7a;
+ }
 
-        @media (max-width: 1200px) {
-            .free-games-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-        }
+ @media (max-width: 1200px) {
+ .free-games-grid {
+ grid-template-columns: repeat(2, 1fr);
+ }
+ }
 
-        @media (max-width: 768px) {
-            .free-games-grid {
-                grid-template-columns: 1fr;
-            }
-        }
+ @media (max-width: 768px) {
+ .free-games-grid {
+ grid-template-columns: 1fr;
+ }
+ }
 
-        /* 响应式适配 */
-        @media (max-width: 1200px) {
-            .container, .nav-container, .copyright {
-                max-width: 1000px;
-            }
-        }
-        
-        @media (max-width: 768px) {
-            /* 移动端仅在这里显示汉堡菜单 */
-            .menu-toggle {
-                display: flex;
-            }
-            
-            .nav-links {
-                position: absolute;
-                top: 70px;
-                left: 0;
-                right: 0;
-                background: #2b2f36;
-                flex-direction: column;
-                align-items: center;
-                gap: 15px;
-                padding: 20px 0;
-                box-shadow: 6px 6px 12px rgba(0, 0, 0, 0.55);
-                transform: translateY(-100%);
-                opacity: 0;
-                transition: all 0.3s ease;
-                pointer-events: none;
-            }
-            
-            .nav-links.active {
-                transform: translateY(0);
-                opacity: 1;
-                pointer-events: auto;
-            }
-            
-            .nav-links li {
-                margin: 0;
-            }
-            
-            /* 移动端网址按钮 - 每行两个 */
-            .url-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-            
-            body {
-                padding: 0;
-            }
-            
-            /* 移动端版权信息 */
-            .copyright {
-                font-size: 0.85rem;
-                padding: 0 15px;
-            }
-            
-            .container, .nav-container, .copyright {
-                max-width: 100%;
-                padding: 0 15px;
-            }
-        }
-    </style>
-    <script type="text/javascript">
-        document.addEventListener('DOMContentLoaded', function() {
-            // 导航菜单切换功能（增加容错，避免电脑端报错）
-            const menuToggle = document.querySelector('.menu-toggle');
-            const navLinks = document.querySelector('.nav-links');
-            
-            if (menuToggle && navLinks) {
-                menuToggle.addEventListener('click', function() {
-                    navLinks.classList.toggle('active');
-                });
-            }
+ /* 响应式适配 */
+ @media (max-width: 1200px) {
+ .container, .nav-container, .copyright {
+ max-width: 1000px;
+ }
+ }
+ 
+ @media (max-width: 768px) {
+ /* 移动端仅在这里显示汉堡菜单 */
+ .menu-toggle {
+ display: flex;
+ }
+ 
+ .nav-links {
+ position: absolute;
+ top: 70px;
+ left: 0;
+ right: 0;
+ background: #2b2f36;
+ flex-direction: column;
+ align-items: center;
+ gap: 15px;
+ padding: 20px 0;
+ box-shadow: 6px 6px 12px rgba(0, 0, 0, 0.55);
+ transform: translateY(-100%);
+ opacity: 0;
+ transition: all 0.3s ease;
+ pointer-events: none;
+ }
+ 
+ .nav-links.active {
+ transform: translateY(0);
+ opacity: 1;
+ pointer-events: auto;
+ }
+ 
+ .nav-links li {
+ margin: 0;
+ }
+ 
+ /* 移动端网址按钮 - 每行两个 */
+ .url-grid {
+ grid-template-columns: repeat(2, 1fr);
+ }
+ 
+ body {
+ padding: 0;
+ }
+ 
+ /* 移动端版权信息 */
+ .copyright {
+ font-size: 0.85rem;
+ padding: 0 15px;
+ }
+ 
+ .container, .nav-container, .copyright {
+ max-width: 100%;
+ padding: 0 15px;
+ }
+ }
+ </style>
+ <script type="text/javascript">
+ document.addEventListener('DOMContentLoaded', function() {
+ // 导航菜单切换功能（增加容错，避免电脑端报错）
+ const menuToggle = document.querySelector('.menu-toggle');
+ const navLinks = document.querySelector('.nav-links');
+ 
+ if (menuToggle && navLinks) {
+ menuToggle.addEventListener('click', function() {
+ navLinks.classList.toggle('active');
+ });
+ }
 
-            // 最新限免游戏（Epic 官方限免接口：https://uapis.cn/api/v1/game/epic-free，自带 CORS 头）
-            (function initFreeGames() {
-                const grid = document.getElementById('fgGrid');
-                const refreshBtn = document.getElementById('fgRefresh');
-                if (!grid) return;
+ // 最新限免游戏（Epic 官方限免接口：https://uapis.cn/api/v1/game/epic-free，自带 CORS 头）
+ (function initFreeGames() {
+ const grid = document.getElementById('fgGrid');
+ const refreshBtn = document.getElementById('fgRefresh');
+ if (!grid) return;
 
-                function esc(s) {
-                    return String(s == null ? '' : s)
-                        .replace(/&/g, '&amp;').replace(/</g, '&lt;')
-                        .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-                }
+ function esc(s) {
+ return String(s == null ? '' : s)
+ .replace(/&/g, '&amp;').replace(/</g, '&lt;')
+ .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+ }
 
-                function renderItem(el) {
-                    const img = el.cover;
-                    const cover = img
-                        ? '<div class="fg-cover"><img src="' + esc(img) + '" loading="lazy" alt="' + esc(el.title) + '"></div>'
-                        : '<div class="fg-cover"><span class="fg-noimg">无封面</span></div>';
-                    const now = !!el.is_free_now;
-                    const badge = now
-                        ? '<span class="fg-badge free">限免中</span>'
-                        : '<span class="fg-badge soon">即将限免</span>';
-                    const price = el.original_price_desc ? '原价 ' + esc(el.original_price_desc) : '';
-                    const period = '限免时间：' + esc(el.free_start) + ' ~ ' + esc(el.free_end);
-                    const url = el.link || '';
-                    const link = url
-                        ? '<a class="fg-link" href="' + esc(url) + '" target="_blank" rel="noopener">前往领取</a>'
-                        : '';
-                    return '' +
-                        '<div class="fg-item">' +
-                            cover +
-                            '<div class="fg-info">' +
-                                '<div class="fg-title">' + esc(el.title) + '</div>' +
-                                (price ? '<div class="fg-period">' + esc(price) + '</div>' : '') +
-                                '<div class="fg-period">' + esc(period) + '</div>' +
-                                '<div class="fg-bottom">' + badge + link + '</div>' +
-                            '</div>' +
-                        '</div>';
-                }
+ function renderItem(el) {
+ const img = el.cover;
+ const cover = img
+ ? '<div class="fg-cover"><img src="' + esc(img) + '" loading="lazy" alt="' + esc(el.title) + '"></div>'
+ : '<div class="fg-cover"><span class="fg-noimg">无封面</span></div>';
+ const now = !!el.is_free_now;
+ const badge = now
+ ? '<span class="fg-badge free">限免中</span>'
+ : '<span class="fg-badge soon">即将限免</span>';
+ const price = el.original_price_desc ? '原价 ' + esc(el.original_price_desc) : '';
+ const period = '限免时间：' + esc(el.free_start) + ' ~ ' + esc(el.free_end);
+ const url = el.link || '';
+ const link = url
+ ? '<a class="fg-link" href="' + esc(url) + '" target="_blank" rel="noopener">前往领取</a>'
+ : '';
+ return '' +
+ '<div class="fg-item">' +
+ cover +
+ '<div class="fg-info">' +
+ '<div class="fg-title">' + esc(el.title) + '</div>' +
+ (price ? '<div class="fg-period">' + esc(price) + '</div>' : '') +
+ '<div class="fg-period">' + esc(period) + '</div>' +
+ '<div class="fg-bottom">' + badge + link + '</div>' +
+ '</div>' +
+ '</div>';
+ }
 
-                function render(data) {
-                    try {
-                        const list = data && data.data;
-                        if (!Array.isArray(list) || !list.length) {
-                            grid.innerHTML = '<div class="fg-loading">当前没有正在限免或即将限免的游戏 🙂</div>';
-                            return;
-                        }
-                        // 正在限免的排前面，即将限免排后面
-                        const now = list.filter(function (el) { return el.is_free_now; });
-                        const soon = list.filter(function (el) { return !el.is_free_now; });
-                        grid.innerHTML = now.concat(soon).map(renderItem).join('');
-                    } catch (e) {
-                        grid.innerHTML = '<div class="fg-error">数据解析失败：' + esc(e.message) + '</div>';
-                    }
-                }
+ function render(data) {
+ try {
+ const list = data && data.data;
+ if (!Array.isArray(list) || !list.length) {
+ grid.innerHTML = '<div class="fg-loading">当前没有正在限免或即将限免的游戏 🙂</div>';
+ return;
+ }
+ // 正在限免的排前面，即将限免排后面
+ const now = list.filter(function (el) { return el.is_free_now; });
+ const soon = list.filter(function (el) { return !el.is_free_now; });
+ grid.innerHTML = now.concat(soon).map(renderItem).join('');
+ } catch (e) {
+ grid.innerHTML = '<div class="fg-error">数据解析失败：' + esc(e.message) + '</div>';
+ }
+ }
 
-                function load() {
-                    grid.innerHTML = '<div class="fg-loading"><i class="bi bi-hourglass-split"></i> 正在获取 Epic 限免游戏…</div>';
-                    fetch('https://uapis.cn/api/v1/game/epic-free', { cache: 'no-store' })
-                        .then(function (r) {
-                            if (!r.ok) throw new Error('HTTP ' + r.status);
-                            return r.json();
-                        })
-                        .then(render)
-                        .catch(function (err) {
-                            grid.innerHTML = '<div class="fg-error">' +
-                                '<i class="bi bi-exclamation-triangle"></i> 获取失败：' + esc(err.message) +
-                                '<br>请检查网络，或确认接口 https://uapis.cn/api/v1/game/epic-free 可访问。</div>';
-                        });
-                }
+ function load() {
+ grid.innerHTML = '<div class="fg-loading"> 正在获取 Epic 限免游戏…</div>';
+ fetch('https://uapis.cn/api/v1/game/epic-free', { cache: 'no-store' })
+ .then(function (r) {
+ if (!r.ok) throw new Error('HTTP ' + r.status);
+ return r.json();
+ })
+ .then(render)
+ .catch(function (err) {
+ grid.innerHTML = '<div class="fg-error">' +
+ '⚠ 获取失败：' + esc(err.message) +
+ '<br>请检查网络，或确认接口 https://uapis.cn/api/v1/game/epic-free 可访问。</div>';
+ });
+ }
 
-                if (refreshBtn) refreshBtn.addEventListener('click', load);
-                load();
-            })();
+ if (refreshBtn) refreshBtn.addEventListener('click', load);
+ load();
+ })();
 
-            // 返回顶部功能增强
-            const backToTopButton = document.createElement('div');
-            backToTopButton.className = 'back-to-top hide';
-            backToTopButton.innerHTML = '<i class="bi bi-rocket-fill"></i>';
-            document.body.appendChild(backToTopButton);
-            
-            // 滚动事件监听
-            let lastScrollTop = 0;
-            const scrollThreshold = 200;
-            
-            window.addEventListener('scroll', function() {
-                const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
-                
-                if (scrollTop > scrollThreshold && scrollTop > lastScrollTop) {
-                    backToTopButton.classList.remove('hide');
-                    backToTopButton.classList.add('show');
-                } else if (scrollTop <= scrollThreshold || scrollTop < lastScrollTop - 50) {
-                    backToTopButton.classList.remove('show');
-                    backToTopButton.classList.add('hide');
-                }
-                
-                lastScrollTop = scrollTop <= 0 ? 0 : scrollTop;
-            });
-            
-            // 点击返回顶部
-            backToTopButton.addEventListener('click', function() {
-                const scrollToTop = () => {
-                    const position = window.pageYOffset || document.documentElement.scrollTop;
-                    
-                    if (position > 0) {
-                        window.requestAnimationFrame(scrollToTop);
-                        window.scrollTo(0, position - Math.max(20, position / 10));
-                    }
-                };
-                
-                scrollToTop();
-            });
-        });
-    </script>
+ // 返回顶部功能增强
+ const backToTopButton = document.createElement('div');
+ backToTopButton.className = 'back-to-top hide';
+ backToTopButton.innerHTML = '↑';
+ document.body.appendChild(backToTopButton);
+ 
+ // 滚动事件监听
+ let lastScrollTop = 0;
+ const scrollThreshold = 200;
+ 
+ window.addEventListener('scroll', function() {
+ const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+ 
+ if (scrollTop > scrollThreshold && scrollTop > lastScrollTop) {
+ backToTopButton.classList.remove('hide');
+ backToTopButton.classList.add('show');
+ } else if (scrollTop <= scrollThreshold || scrollTop < lastScrollTop - 50) {
+ backToTopButton.classList.remove('show');
+ backToTopButton.classList.add('hide');
+ }
+ 
+ lastScrollTop = scrollTop <= 0 ? 0 : scrollTop;
+ });
+ 
+ // 点击返回顶部
+ backToTopButton.addEventListener('click', function() {
+ const scrollToTop = () => {
+ const position = window.pageYOffset || document.documentElement.scrollTop;
+ 
+ if (position > 0) {
+ window.requestAnimationFrame(scrollToTop);
+ window.scrollTo(0, position - Math.max(20, position / 10));
+ }
+ };
+ 
+ scrollToTop();
+ });
+ });
+ </script>
 </head>
 <body>
-    <!-- 导航菜单 -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="./" class="logo">
+ <!-- 导航菜单 -->
+ <nav class="navbar">
+ <div class="nav-container">
+ <a href="./" class="logo">
 <img src="/logo.png" width="250" height="50" alt="" />
-            </a>
-            <ul class="nav-links">
-                <li><a href="./"><i class="bi bi-browser-firefox"></i> 网站首页</a></li>
-                <li><a href="/blog.html"><i class="bi bi-reddit"></i> 个人博客</a></li>
-                <li><a href="/epic.html" class="active"><i class="bi bi-controller"></i> Epic限免</a></li>
-                <li><a href="/mp3.html"><i class="bi bi-earbuds"></i> 音乐试听</a></li>
-                <li><a href="/video.html"><i class="bi bi-camera-reels"></i> 电影推荐</a></li>
-                <li><a href="/tool.html"><i class="bi bi-tools"></i> 在线工具</a></li>
-                <li><a href="/ly.html"><i class="bi bi-easel2"></i> 春晚直播</a></li>
-                <li><a href="/ds.html"><i class="bi bi-cup-hot"></i> 赞助打赏</a></li>
-            </ul>
-            <div class="menu-toggle">
-                <i class="bi bi-filter-circle-fill"></i>
-            </div>
-        </div>
-    </nav>
-    
-    <!-- 最新限免游戏（Epic 接口） -->
-    <section class="free-games-section">
-        <div class="free-games-card">
-            <div class="free-games-head">
-                <div class="free-games-title"><i class="bi bi-controller"></i> Epic最新限免游戏</div>
-                <button class="free-games-refresh" id="fgRefresh"><i class="bi bi-arrow-clockwise"></i> 刷新</button>
-            </div>
-            <div class="free-games-grid" id="fgGrid">
-                <div class="fg-loading"><i class="bi bi-hourglass-split"></i> 正在获取 Epic 限免游戏…</div>
-            </div>
-        </div>
-    </section>
-    
+ </a>
+ <ul class="nav-links">
+ <li><a href="./"> 网站首页</a></li>
+ <li><a href="/blog.html"> 个人博客</a></li>
+ <li><a href="/epic.html" class="active"> Epic限免</a></li>
+ <li><a href="/mp3.html"> 音乐试听</a></li>
+ <li><a href="/video.html"> 电影推荐</a></li>
+ <li><a href="/tool.html"> 在线工具</a></li>
+ <li><a href="/ly.html"> 春晚直播</a></li>
+ <li><a href="/ds.html"> 赞助打赏</a></li>
+ </ul>
+ <div class="menu-toggle">
+ ☰
+ </div>
+ </div>
+ </nav>
+ 
+ <!-- 最新限免游戏（Epic 接口） -->
+ <section class="free-games-section">
+ <div class="free-games-card">
+ <div class="free-games-head">
+ <div class="free-games-title"> Epic最新限免游戏</div>
+ <button class="free-games-refresh" id="fgRefresh"> 刷新</button>
+ </div>
+ <div class="free-games-grid" id="fgGrid">
+ <div class="fg-loading"> 正在获取 Epic 限免游戏…</div>
+ </div>
+ </div>
+ </section>
+ 
 <!--PC和WAP自适应版-->
 
-    <!-- 底部版权信息 -->
-    <footer>
-        <div class="copyright">
-            <p><i class="bi bi-cc-circle-fill"></i> <a href="./" target="_blank">林熙导航网 - Epic限免游戏</a> 版权所有</p>
-            <p>本站提供的工具仅供学习交流使用，请勿用于商业用途</p>
-            <p><a href="/icp" target="_blank"><i class="bi bi-browser-firefox" style="color: #a79552;"></i> 萌ICP备10000000号-1</a></p>
-        </div>
-    </footer>
+ <!-- 底部版权信息 -->
+ <footer>
+ <div class="copyright">
+ <p>© 2026 <a href="./" target="_blank">林熙导航网 - Epic限免游戏</a> 版权所有</p>
+ <p>本站提供的工具仅供学习交流使用，请勿用于商业用途</p>
+ <p><a href="/icp" target="_blank"> 萌ICP备10000000号-1</a></p>
+ </div>
+ </footer>
 </body>
 </html>
