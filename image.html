@@ -2,800 +2,811 @@
 <html lang="zh-CN">
 
 <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="Keywords" content="林熙导航网,林熙网址收录,在线工具，林熙资源网，林熙blog"/>
-    <meta name="description" content="林熙导航网，免费收录实用网址大全！"/>
-    <title>⎛⎝ 林熙图片画廊 ⎠⎞丨精选壁纸图片大全！</title>
-    <link href="/favicon.ico" rel="icon">
-    <body oncontextmenu=self.event.returnValue=false>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
-    <style>
+ <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <meta name="Keywords" content="林熙导航网,林熙网址收录,在线工具，林熙资源网，林熙blog"/>
+ <meta name="description" content="林熙图片画廊，精选壁纸图片大全！"/>
+ <title>⎛⎝ 林熙图片画廊 ⎠⎞丨精选壁纸图片大全！</title>
+ <link href="/favicon.ico" rel="icon">
+ <body oncontextmenu=self.event.returnValue=false>
+ <style>
+ @font-face {
+  font-family: "乐米柔和圆体";
+  src: url("https://57dh.sylu.cc/%E4%B9%90%E7%B1%B3%E6%B2%90%E5%92%8C%E5%9C%86%E4%BD%93.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap; /* 字体没加载完先用系统字体，避免空白文字 */
+}
+
+/* 全局全部网页使用该字体，保留兜底系统字体 */
+* {
+  font-family: "乐米柔和圆体", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+}
 @font-face {
-    font-family: 'MyCustomFont';
-    src:url('/kl.ttf') format('truetype');
-    font-weight: normal;
-    font-style: normal;
+ font-family: 'MyCustomFont';
+ src:url('/kl.ttf') format('truetype');
+ font-weight: normal;
+ font-style: normal;
 }
 
 * {
-    font-family: 'MyCustomFont', sans-serif;
+ font-family: 'MyCustomFont', sans-serif;
 }
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-        
-        /* 拟态核心基础样式 - 统一背景色 + 阴影逻辑 */
-        body {
-            /* 拟态主背景色：浅灰调，适配拟态光影 */
-            background: #2d3139;
-            color: #aeb6c2;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            min-height: 100vh;
-            padding: 0;
-            line-height: 1.6;
-            scroll-behavior: smooth;
-            display: flex;
-            flex-direction: column;
-            overflow-x: hidden;
-        }
-        
-        /* 移除原渐变背景和伪元素，替换为拟态简洁背景 */
-        body::before, body::after {
-            display: none;
-        }
-        
-        /* 导航菜单样式 - 新拟态 */
-        .navbar {
-            background: #2d3139;
-            padding: 0 20px;
-            position: relative;
-            z-index: 100;
-            box-shadow: 
-                8px 8px 16px #1f2228,
-                -8px -8px 16px #3b4049;
-            border-radius: 0 0 20px 20px;
-        }
-        
-        .nav-container {
-            max-width: 1600px;
-            margin: 0 auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            height: 70px;
-        }
-        
-        .logo {
-            color: #cbd2dc;
-            font-size: 1.5rem;
-            font-weight: bold;
-            text-decoration: none;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-        
-        .logo i {
-            color: #8b95a3;
-        }
-        
-        .nav-links {
-            display: flex;
-            list-style: none;
-            gap: 30px;
-        }
-        
-        .nav-links a {
-            color: #aeb6c2;
-            text-decoration: none;
-            font-size: 1rem;
-            transition: all 0.3s ease;
-            padding: 8px 15px;
-            border-radius: 10px;
-            position: relative;
-        }
-        
-        .nav-links a:hover {
-            color: #4299e1;
-            box-shadow: 
-                inset 4px 4px 8px #1f2228,
-                inset -4px -4px 8px #3b4049;
-        }
-        
-        .nav-links a.active {
-            color: #4299e1;
-            box-shadow: 
-                inset 4px 4px 8px #1f2228,
-                inset -4px -4px 8px #3b4049;
-        }
-        
-        /* 汉堡菜单按钮 - 新拟态 
-           修复：电脑端默认隐藏，移动端显示 */
-        .menu-toggle {
-            cursor: pointer;
-            font-size: 1.5rem;
-            color: #aeb6c2;
-            width: 45px;
-            height: 45px;
-            border-radius: 50%;
-            display: none; /* 电脑端默认隐藏 */
-            align-items: center;
-            justify-content: center;
-            box-shadow: 
-                4px 4px 8px #1f2228,
-                -4px -4px 8px #3b4049;
-        }
-        
-        .container {
-            max-width: 1600px;
-            margin: 0 auto;
-            padding: 30px 20px;
-            width: 100%;
-        }
-        
-        /* 分类信息拟态样式 */
-        .url-category-info {
-            background: #2d3139;
-            border-radius: 16px;
-            padding: 20px 25px;
-            margin-bottom: 20px;
-            /* 拟态凸起阴影 */
-            box-shadow: 
-                8px 8px 16px #1f2228,
-                -8px -8px 16px #3b4049;
-            border: none; /* 移除原边框，拟态不需要 */
-        }
-        
-        .url-category-info h2 {
-            color: #e2e8f0;
-            margin-bottom: 8px;
-            font-size: 1.3rem;
-            text-shadow: 1px 1px 2px #1f2228, -1px -1px 2px #3b4049;
-        }
-        
-        .url-category-info p {
-            color: #8b95a3;
-            margin-bottom: 0;
-        }
-        
-        .url-buttons {
-            margin: 10px auto 20px;
-            padding: 20px 25px;
-            max-width: 100%;
-            width: 100%;
-            background: #2d3139;
-            border-radius: 16px;
-            box-shadow: 
-                8px 8px 16px #1f2228,
-                -8px -8px 16px #3b4049;
-            border: none;
-        }
-        
-        .url-grid {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 20px;
-            width: 100%;
-        }
-        
-        /* 按钮拟态样式 */
-        .url-button {
-            display: inline-block;
-            background: #2d3139;
-            border-radius: 12px;
-            color: #aeb6c2;
-            padding: 15px 20px;
-            text-decoration: none;
-            font-size: 1rem;
-            font-weight: 500;
-            text-align: center;
-            /* 拟态凸起阴影 */
-            box-shadow: 
-                6px 6px 12px #1f2228,
-                -6px -6px 12px #3b4049;
-            transition: all 0.3s ease;
-            width: 100%;
-            border: none;
-        }
-        
-        .url-button:hover {
-            /* 悬浮按压效果 */
-            box-shadow: 
-                inset 4px 4px 8px #1f2228,
-                inset -4px -4px 8px #3b4049;
-            color: #4299e1;
-            transform: translateY(0); /* 移除原位移，拟态更内敛 */
-        }
+ * {
+ box-sizing: border-box;
+ margin: 0;
+ padding: 0;
+ }
+ 
+ /* 拟态核心基础样式 - 统一背景色 + 阴影逻辑 */
+ body {
+ /* 拟态主背景色：浅灰调，适配拟态光影 */
+ background: #2d3139;
+ color: #aeb6c2;
+ font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ min-height: 100vh;
+ padding: 0;
+ line-height: 1.6;
+ scroll-behavior: smooth;
+ display: flex;
+ flex-direction: column;
+ overflow-x: hidden;
+ }
+ 
+ /* 移除原渐变背景和伪元素，替换为拟态简洁背景 */
+ body::before, body::after {
+ display: none;
+ }
+ 
+ /* 导航菜单样式 - 新拟态 */
+ .navbar {
+ background: #2d3139;
+ padding: 0 20px;
+ position: relative;
+ z-index: 100;
+ box-shadow: 
+ 8px 8px 16px #1f2228,
+ -8px -8px 16px #3b4049;
+ border-radius: 0 0 20px 20px;
+ }
+ 
+ .nav-container {
+ max-width: 1600px;
+ margin: 0 auto;
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ height: 70px;
+ }
+ 
+ .logo {
+ color: #cbd2dc;
+ font-size: 1.5rem;
+ font-weight: bold;
+ text-decoration: none;
+ display: flex;
+ align-items: center;
+ gap: 10px;
+ }
+ 
+ .logo i {
+ color: #8b95a3;
+ }
+ 
+ .nav-links {
+ display: flex;
+ list-style: none;
+ gap: 30px;
+ }
+ 
+ .nav-links a {
+ color: #aeb6c2;
+ text-decoration: none;
+ font-size: 1rem;
+ transition: all 0.3s ease;
+ padding: 8px 15px;
+ border-radius: 10px;
+ position: relative;
+ }
+ 
+ .nav-links a:hover {
+ color: #4299e1;
+ box-shadow: 
+ inset 4px 4px 8px #1f2228,
+ inset -4px -4px 8px #3b4049;
+ }
+ 
+ .nav-links a.active {
+ color: #4299e1;
+ box-shadow: 
+ inset 4px 4px 8px #1f2228,
+ inset -4px -4px 8px #3b4049;
+ }
+ 
+ /* 汉堡菜单按钮 - 新拟态 
+ 修复：电脑端默认隐藏，移动端显示 */
+ .menu-toggle {
+ cursor: pointer;
+ font-size: 1.5rem;
+ color: #aeb6c2;
+ width: 45px;
+ height: 45px;
+ border-radius: 50%;
+ display: none; /* 电脑端默认隐藏 */
+ align-items: center;
+ justify-content: center;
+ box-shadow: 
+ 4px 4px 8px #1f2228,
+ -4px -4px 8px #3b4049;
+ }
+ 
+ .container {
+ max-width: 1600px;
+ margin: 0 auto;
+ padding: 30px 20px;
+ width: 100%;
+ }
+ 
+ /* 分类信息拟态样式 */
+ .url-category-info {
+ background: #2d3139;
+ border-radius: 16px;
+ padding: 20px 25px;
+ margin-bottom: 20px;
+ /* 拟态凸起阴影 */
+ box-shadow: 
+ 8px 8px 16px #1f2228,
+ -8px -8px 16px #3b4049;
+ border: none; /* 移除原边框，拟态不需要 */
+ }
+ 
+ .url-category-info h2 {
+ color: #e2e8f0;
+ margin-bottom: 8px;
+ font-size: 1.3rem;
+ text-shadow: 1px 1px 2px #1f2228, -1px -1px 2px #3b4049;
+ }
+ 
+ .url-category-info p {
+ color: #8b95a3;
+ margin-bottom: 0;
+ }
+ 
+ .url-buttons {
+ margin: 10px auto 20px;
+ padding: 20px 25px;
+ max-width: 100%;
+ width: 100%;
+ background: #2d3139;
+ border-radius: 16px;
+ box-shadow: 
+ 8px 8px 16px #1f2228,
+ -8px -8px 16px #3b4049;
+ border: none;
+ }
+ 
+ .url-grid {
+ display: grid;
+ grid-template-columns: repeat(4, 1fr);
+ gap: 20px;
+ width: 100%;
+ }
+ 
+ /* 按钮拟态样式 */
+ .url-button {
+ display: inline-block;
+ background: #2d3139;
+ border-radius: 12px;
+ color: #aeb6c2;
+ padding: 15px 20px;
+ text-decoration: none;
+ font-size: 1rem;
+ font-weight: 500;
+ text-align: center;
+ /* 拟态凸起阴影 */
+ box-shadow: 
+ 6px 6px 12px #1f2228,
+ -6px -6px 12px #3b4049;
+ transition: all 0.3s ease;
+ width: 100%;
+ border: none;
+ }
+ 
+ .url-button:hover {
+ /* 悬浮按压效果 */
+ box-shadow: 
+ inset 4px 4px 8px #1f2228,
+ inset -4px -4px 8px #3b4049;
+ color: #4299e1;
+ transform: translateY(0); /* 移除原位移，拟态更内敛 */
+ }
 
-        /* 画廊区域拟态 */
-        .gallery-section {
-            margin: 40px 0;
-            padding: 30px 25px;
-            background: #2d3139;
-            border-radius: 20px;
-            box-shadow: 
-                10px 10px 20px #1f2228,
-                -10px -10px 20px #3b4049;
-            border: none;
-        }
+ /* 画廊区域拟态 */
+ .gallery-section {
+ margin: 40px 0;
+ padding: 30px 25px;
+ background: #2d3139;
+ border-radius: 20px;
+ box-shadow: 
+ 10px 10px 20px #1f2228,
+ -10px -10px 20px #3b4049;
+ border: none;
+ }
 
-        .gallery-title {
-            color: #e2e8f0;
-            margin-bottom: 25px;
-            font-size: 1.5rem;
-            text-shadow: 1px 1px 2px #1f2228, -1px -1px 2px #3b4049;
-            padding-left: 15px;
-            border-left: 4px solid #4299e1;
-        }
+ .gallery-title {
+ color: #e2e8f0;
+ margin-bottom: 25px;
+ font-size: 1.5rem;
+ text-shadow: 1px 1px 2px #1f2228, -1px -1px 2px #3b4049;
+ padding-left: 15px;
+ border-left: 4px solid #4299e1;
+ }
 
-        .masonry-grid {
-            column-count: 1;
-            column-gap: 20px;
-        }
+ .masonry-grid {
+ column-count: 1;
+ column-gap: 20px;
+ }
 
-        @media (min-width: 640px) {
-            .masonry-grid {
-                column-count: 2;
-            }
-        }
+ @media (min-width: 640px) {
+ .masonry-grid {
+ column-count: 2;
+ }
+ }
 
-        @media (min-width: 768px) {
-            .masonry-grid {
-                column-count: 3;
-            }
-        }
+ @media (min-width: 768px) {
+ .masonry-grid {
+ column-count: 3;
+ }
+ }
 
-        @media (min-width: 1024px) {
-            .masonry-grid {
-                column-count: 4;
-            }
-        }
+ @media (min-width: 1024px) {
+ .masonry-grid {
+ column-count: 4;
+ }
+ }
 
-        @media (min-width: 1280px) {
-            .masonry-grid {
-                column-count: 5;
-            }
-        }
+ @media (min-width: 1280px) {
+ .masonry-grid {
+ column-count: 5;
+ }
+ }
 
-        /* 图片项拟态 */
-        .masonry-item {
-            break-inside: avoid;
-            margin-bottom: 20px;
-            border-radius: 16px;
-            overflow: hidden;
-            /* 拟态凸起阴影 */
-            box-shadow: 
-                8px 8px 16px #1f2228,
-                -8px -8px 16px #3b4049;
-            transition: all 0.3s ease;
-            cursor: pointer;
-        }
+ /* 图片项拟态 */
+ .masonry-item {
+ break-inside: avoid;
+ margin-bottom: 20px;
+ border-radius: 16px;
+ overflow: hidden;
+ /* 拟态凸起阴影 */
+ box-shadow: 
+ 8px 8px 16px #1f2228,
+ -8px -8px 16px #3b4049;
+ transition: all 0.3s ease;
+ cursor: pointer;
+ }
 
-        .masonry-item:hover {
-            /* 悬浮轻微按压 */
-            box-shadow: 
-                4px 4px 8px #1f2228,
-                -4px -4px 8px #3b4049;
-            transform: translateY(0);
-        }
+ .masonry-item:hover {
+ /* 悬浮轻微按压 */
+ box-shadow: 
+ 4px 4px 8px #1f2228,
+ -4px -4px 8px #3b4049;
+ transform: translateY(0);
+ }
 
-        .masonry-img {
-            width: 100%;
-            display: block;
-            transition: opacity 0.3s ease;
-            border-radius: 16px; /* 图片适配容器圆角 */
-        }
+ .masonry-img {
+ width: 100%;
+ display: block;
+ transition: opacity 0.3s ease;
+ border-radius: 16px; /* 图片适配容器圆角 */
+ }
 
-        .masonry-item:hover .masonry-img {
-            opacity: 0.95;
-        }
+ .masonry-item:hover .masonry-img {
+ opacity: 0.95;
+ }
 
-        /* 图片弹窗拟态样式 */
-        .image-modal {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            /* 半透明拟态背景 */
-            background: rgba(15, 17, 20, 0.92);
-            backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            z-index: 1000;
-            opacity: 0;
-            visibility: hidden;
-            transition: opacity 0.3s ease, visibility 0.3s ease;
-        }
+ /* 图片弹窗拟态样式 */
+ .image-modal {
+ position: fixed;
+ top: 0;
+ left: 0;
+ width: 100%;
+ height: 100%;
+ /* 半透明拟态背景 */
+ background: rgba(15, 17, 20, 0.92);
+ backdrop-filter: blur(10px);
+ -webkit-backdrop-filter: blur(10px);
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ z-index: 1000;
+ opacity: 0;
+ visibility: hidden;
+ transition: opacity 0.3s ease, visibility 0.3s ease;
+ }
 
-        .image-modal.active {
-            opacity: 1;
-            visibility: visible;
-        }
+ .image-modal.active {
+ opacity: 1;
+ visibility: visible;
+ }
 
-        .modal-content {
-            max-width: 90%;
-            max-height: 90vh;
-            position: relative;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            padding: 20px;
-            /* 弹窗拟态凸起 */
-            background: #2d3139;
-            border-radius: 20px;
-            box-shadow: 
-                15px 15px 30px #1f2228,
-                -15px -15px 30px #3b4049;
-        }
+ .modal-content {
+ max-width: 90%;
+ max-height: 90vh;
+ position: relative;
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ padding: 20px;
+ /* 弹窗拟态凸起 */
+ background: #2d3139;
+ border-radius: 20px;
+ box-shadow: 
+ 15px 15px 30px #1f2228,
+ -15px -15px 30px #3b4049;
+ }
 
-        .modal-img-container {
-            max-width: 100%;
-            max-height: 75vh;
-            border-radius: 16px;
-            overflow: hidden;
-            /* 图片容器拟态 */
-            box-shadow: 
-                inset 2px 2px 5px #1f2228,
-                inset -2px -2px 5px #3b4049;
-        }
+ .modal-img-container {
+ max-width: 100%;
+ max-height: 75vh;
+ border-radius: 16px;
+ overflow: hidden;
+ /* 图片容器拟态 */
+ box-shadow: 
+ inset 2px 2px 5px #1f2228,
+ inset -2px -2px 5px #3b4049;
+ }
 
-        .modal-img {
-            max-width: 100%;
-            max-height: 75vh;
-            border-radius: 16px;
-        }
+ .modal-img {
+ max-width: 100%;
+ max-height: 75vh;
+ border-radius: 16px;
+ }
 
-        /* 图片描述文字拟态 */
-        .modal-caption {
-            color: #aeb6c2;
-            font-size: 1rem;
-            margin-top: 20px;
-            max-width: 80%;
-            text-align: center;
-            line-height: 1.6;
-            padding: 15px 20px;
-            background: #2d3139;
-            border-radius: 12px;
-            /* 拟态内凹 */
-            box-shadow: 
-                inset 4px 4px 8px #1f2228,
-                inset -4px -4px 8px #3b4049;
-        }
+ /* 图片描述文字拟态 */
+ .modal-caption {
+ color: #aeb6c2;
+ font-size: 1rem;
+ margin-top: 20px;
+ max-width: 80%;
+ text-align: center;
+ line-height: 1.6;
+ padding: 15px 20px;
+ background: #2d3139;
+ border-radius: 12px;
+ /* 拟态内凹 */
+ box-shadow: 
+ inset 4px 4px 8px #1f2228,
+ inset -4px -4px 8px #3b4049;
+ }
 
-        /* 关闭/切换按钮拟态 */
-        .close-modal {
-            position: absolute;
-            top: 20px;
-            right: 20px;
-            color: #aeb6c2;
-            font-size: 1.8rem;
-            cursor: pointer;
-            transition: all 0.3s ease;
-            /* 圆形拟态按钮 */
-            width: 40px;
-            height: 40px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background: #2d3139;
-            box-shadow: 
-                4px 4px 8px #1f2228,
-                -4px -4px 8px #3b4049;
-        }
+ /* 关闭/切换按钮拟态 */
+ .close-modal {
+ position: absolute;
+ top: 20px;
+ right: 20px;
+ color: #aeb6c2;
+ font-size: 1.8rem;
+ cursor: pointer;
+ transition: all 0.3s ease;
+ /* 圆形拟态按钮 */
+ width: 40px;
+ height: 40px;
+ border-radius: 50%;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ background: #2d3139;
+ box-shadow: 
+ 4px 4px 8px #1f2228,
+ -4px -4px 8px #3b4049;
+ }
 
-        .close-modal:hover {
-            color: #e53e3e;
-            /* 按压效果 */
-            box-shadow: 
-                inset 2px 2px 5px #1f2228,
-                inset -2px -2px 5px #3b4049;
-        }
+ .close-modal:hover {
+ color: #e53e3e;
+ /* 按压效果 */
+ box-shadow: 
+ inset 2px 2px 5px #1f2228,
+ inset -2px -2px 5px #3b4049;
+ }
 
-        .modal-prev, .modal-next {
-            position: absolute;
-            top: 50%;
-            transform: translateY(-50%);
-            color: #aeb6c2;
-            font-size: 1.8rem;
-            cursor: pointer;
-            padding: 0;
-            transition: all 0.3s ease;
-            z-index: 10;
-            /* 圆形拟态按钮 */
-            width: 45px;
-            height: 45px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background: #2d3139;
-            box-shadow: 
-                4px 4px 8px #1f2228,
-                -4px -4px 8px #3b4049;
-        }
+ .modal-prev, .modal-next {
+ position: absolute;
+ top: 50%;
+ transform: translateY(-50%);
+ color: #aeb6c2;
+ font-size: 1.8rem;
+ cursor: pointer;
+ padding: 0;
+ transition: all 0.3s ease;
+ z-index: 10;
+ /* 圆形拟态按钮 */
+ width: 45px;
+ height: 45px;
+ border-radius: 50%;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ background: #2d3139;
+ box-shadow: 
+ 4px 4px 8px #1f2228,
+ -4px -4px 8px #3b4049;
+ }
 
-        .modal-prev {
-            left: -60px;
-        }
+ .modal-prev {
+ left: -60px;
+ }
 
-        .modal-next {
-            right: -60px;
-        }
+ .modal-next {
+ right: -60px;
+ }
 
-        .modal-prev:hover, .modal-next:hover {
-            color: #4299e1;
-            /* 按压效果 */
-            box-shadow: 
-                inset 2px 2px 5px #1f2228,
-                inset -2px -2px 5px #3b4049;
-            transform: translateY(-50%) scale(1.05);
-        }
+ .modal-prev:hover, .modal-next:hover {
+ color: #4299e1;
+ /* 按压效果 */
+ box-shadow: 
+ inset 2px 2px 5px #1f2228,
+ inset -2px -2px 5px #3b4049;
+ transform: translateY(-50%) scale(1.05);
+ }
 
-        /* 返回顶部按钮拟态 */
-        .back-to-top {
-            position: fixed;
-            bottom: 30px;
-            right: 30px;
-            background: #2d3139;
-            color: #4299e1;
-            width: 55px;
-            height: 55px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.8rem;
-            /* 拟态凸起 */
-            box-shadow: 
-                8px 8px 16px #1f2228,
-                -8px -8px 16px #3b4049;
-            cursor: pointer;
-            opacity: 0;
-            visibility: hidden;
-            transition: all 0.3s ease;
-            z-index: 99;
-            border: none;
-        }
-        
-        .back-to-top.show {
-            opacity: 1;
-            visibility: visible;
-        }
-        
-        .back-to-top.hide {
-            opacity: 0;
-            visibility: hidden;
-        }
-        
-        .back-to-top:hover {
-            /* 按压效果 */
-            box-shadow: 
-                inset 4px 4px 8px #1f2228,
-                inset -4px -4px 8px #3b4049;
-            color: #63b3ed;
-            transform: translateY(0);
-        }
-        
-        /* 页脚拟态 */
-        footer {
-            background: #2d3139;
-            margin-top: auto;
-            padding: 30px 0;
-            border-top: none;
-            /* 拟态凸起 */
-            box-shadow: 
-                0 -8px 16px #1f2228;
-            border-radius: 20px 20px 0 0;
-        }
-        
-        .copyright {
-            max-width: 1600px;
-            margin: 0 auto;
-            padding: 0 20px;
-            text-align: center;
-            color: #8b95a3;
-            font-size: 0.9rem;
-        }
-        
-        .copyright p {
-            margin: 8px 0;
-            text-shadow: 1px 1px 2px #1f2228, -1px -1px 2px #3b4049;
-        }
-        
-        .copyright a {
-            color: #4299e1;
-            text-decoration: none;
-            transition: color 0.3s ease;
-            padding: 5px 10px;
-            border-radius: 8px;
-        }
-        
-        .copyright a:hover {
-            color: #63b3ed;
-            /* 轻微内凹 */
-            box-shadow: 
-                inset 2px 2px 4px #1f2228,
-                inset -2px -2px 4px #3b4049;
-            text-decoration: none;
-        }
-        
-        /* 响应式适配 */
-        @media (max-width: 1200px) {
-            .container, .nav-container, .copyright {
-                max-width: 1000px;
-            }
-        }
-        
-        @media (max-width: 768px) {
-            /* 移动端显示汉堡菜单 */
-            .menu-toggle {
-                display: flex;
-            }
-            
-            .nav-links {
-                position: absolute;
-                top: 70px;
-                left: 0;
-                right: 0;
-                background: #2d3139;
-                flex-direction: column;
-                align-items: center;
-                gap: 0;
-                padding: 20px 0;
-                /* 拟态阴影 */
-                box-shadow: 
-                    8px 8px 16px #1f2228,
-                    -8px -8px 16px #3b4049;
-                transform: translateY(-100%);
-                opacity: 0;
-                transition: all 0.3s ease;
-                pointer-events: none;
-                border-radius: 0 0 20px 20px;
-            }
-            
-            .nav-links.active {
-                transform: translateY(0);
-                opacity: 1;
-                pointer-events: auto;
-            }
-            
-            .nav-links li {
-                margin: 10px 0;
-            }
-            
-            .url-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-            
-            body {
-                padding: 0;
-            }
-            
-            .copyright {
-                font-size: 0.85rem;
-                padding: 0 15px;
-            }
-            
-            .container, .nav-container, .copyright {
-                max-width: 100%;
-                padding: 0 15px;
-            }
+ /* 返回顶部按钮拟态 */
+ .back-to-top {
+ position: fixed;
+ bottom: 30px;
+ right: 30px;
+ background: #2d3139;
+ color: #4299e1;
+ width: 55px;
+ height: 55px;
+ border-radius: 50%;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ font-size: 1.8rem;
+ /* 拟态凸起 */
+ box-shadow: 
+ 8px 8px 16px #1f2228,
+ -8px -8px 16px #3b4049;
+ cursor: pointer;
+ opacity: 0;
+ visibility: hidden;
+ transition: all 0.3s ease;
+ z-index: 99;
+ border: none;
+ }
+ 
+ .back-to-top.show {
+ opacity: 1;
+ visibility: visible;
+ }
+ 
+ .back-to-top.hide {
+ opacity: 0;
+ visibility: hidden;
+ }
+ 
+ .back-to-top:hover {
+ /* 按压效果 */
+ box-shadow: 
+ inset 4px 4px 8px #1f2228,
+ inset -4px -4px 8px #3b4049;
+ color: #63b3ed;
+ transform: translateY(0);
+ }
+ 
+ /* 页脚拟态 */
+ footer {
+ background: #2d3139;
+ margin-top: auto;
+ padding: 30px 0;
+ border-top: none;
+ /* 拟态凸起 */
+ box-shadow: 
+ 0 -8px 16px #1f2228;
+ border-radius: 20px 20px 0 0;
+ }
+ 
+ .copyright {
+ max-width: 1600px;
+ margin: 0 auto;
+ padding: 0 20px;
+ text-align: center;
+ color: #8b95a3;
+ font-size: 0.9rem;
+ }
+ 
+ .copyright p {
+ margin: 8px 0;
+ text-shadow: 1px 1px 2px #1f2228, -1px -1px 2px #3b4049;
+ }
+ 
+ .copyright a {
+ color: #4299e1;
+ text-decoration: none;
+ transition: color 0.3s ease;
+ padding: 5px 10px;
+ border-radius: 8px;
+ }
+ 
+ .copyright a:hover {
+ color: #63b3ed;
+ /* 轻微内凹 */
+ box-shadow: 
+ inset 2px 2px 4px #1f2228,
+ inset -2px -2px 4px #3b4049;
+ text-decoration: none;
+ }
+ 
+ /* 响应式适配 */
+ @media (max-width: 1200px) {
+ .container, .nav-container, .copyright {
+ max-width: 1000px;
+ }
+ }
+ 
+ @media (max-width: 768px) {
+ /* 移动端显示汉堡菜单 */
+ .menu-toggle {
+ display: flex;
+ }
+ 
+ .nav-links {
+ position: absolute;
+ top: 70px;
+ left: 0;
+ right: 0;
+ background: #2d3139;
+ flex-direction: column;
+ align-items: center;
+ gap: 0;
+ padding: 20px 0;
+ /* 拟态阴影 */
+ box-shadow: 
+ 8px 8px 16px #1f2228,
+ -8px -8px 16px #3b4049;
+ transform: translateY(-100%);
+ opacity: 0;
+ transition: all 0.3s ease;
+ pointer-events: none;
+ border-radius: 0 0 20px 20px;
+ }
+ 
+ .nav-links.active {
+ transform: translateY(0);
+ opacity: 1;
+ pointer-events: auto;
+ }
+ 
+ .nav-links li {
+ margin: 10px 0;
+ }
+ 
+ .url-grid {
+ grid-template-columns: repeat(2, 1fr);
+ }
+ 
+ body {
+ padding: 0;
+ }
+ 
+ .copyright {
+ font-size: 0.85rem;
+ padding: 0 15px;
+ }
+ 
+ .container, .nav-container, .copyright {
+ max-width: 100%;
+ padding: 0 15px;
+ }
 
-            /* 移动端弹窗按钮适配 */
-            .close-modal {
-                top: 15px;
-                right: 15px;
-                width: 35px;
-                height: 35px;
-                font-size: 1.5rem;
-            }
-            
-            .modal-prev, .modal-next {
-                font-size: 1.5rem;
-                width: 40px;
-                height: 40px;
-                left: 15px;
-                right: 15px;
-            }
-            
-            .modal-prev {
-                left: 15px;
-            }
-            
-            .modal-next {
-                right: 15px;
-            }
-            
-            .modal-caption {
-                font-size: 0.9rem;
-                max-width: 95%;
-                padding: 12px 15px;
-            }
-        }
-    </style>
-    <script type="text/javascript">
-        document.addEventListener('DOMContentLoaded', function() {
-            // 导航菜单切换功能
-            const menuToggle = document.querySelector('.menu-toggle');
-            const navLinks = document.querySelector('.nav-links');
-            
-            // 修复：增加判断，避免移动端菜单按钮不存在时报错
-            if (menuToggle && navLinks) {
-                menuToggle.addEventListener('click', function() {
-                    navLinks.classList.toggle('active');
-                });
-            }
-            
-            // 返回顶部功能增强
-            const backToTopButton = document.createElement('div');
-            backToTopButton.className = 'back-to-top hide';
-            backToTopButton.innerHTML = '<i class="bi bi-rocket-fill"></i>';
-            document.body.appendChild(backToTopButton);
-            
-            // 滚动事件监听
-            let lastScrollTop = 0;
-            const scrollThreshold = 200;
-            
-            window.addEventListener('scroll', function() {
-                const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
-                
-                if (scrollTop > scrollThreshold && scrollTop > lastScrollTop) {
-                    backToTopButton.classList.remove('hide');
-                    backToTopButton.classList.add('show');
-                } else if (scrollTop <= scrollThreshold || scrollTop < lastScrollTop - 50) {
-                    backToTopButton.classList.remove('show');
-                    backToTopButton.classList.add('hide');
-                }
-                
-                lastScrollTop = scrollTop <= 0 ? 0 : scrollTop;
-            });
-            
-            // 点击返回顶部
-            backToTopButton.addEventListener('click', function() {
-                const scrollToTop = () => {
-                    const position = window.pageYOffset || document.documentElement.scrollTop;
-                    
-                    if (position > 0) {
-                        window.requestAnimationFrame(scrollToTop);
-                        window.scrollTo(0, position - Math.max(20, position / 10));
-                    }
-                };
-                
-                scrollToTop();
-            });
+ /* 移动端弹窗按钮适配 */
+ .close-modal {
+ top: 15px;
+ right: 15px;
+ width: 35px;
+ height: 35px;
+ font-size: 1.5rem;
+ }
+ 
+ .modal-prev, .modal-next {
+ font-size: 1.5rem;
+ width: 40px;
+ height: 40px;
+ left: 15px;
+ right: 15px;
+ }
+ 
+ .modal-prev {
+ left: 15px;
+ }
+ 
+ .modal-next {
+ right: 15px;
+ }
+ 
+ .modal-caption {
+ font-size: 0.9rem;
+ max-width: 95%;
+ padding: 12px 15px;
+ }
+ }
+ </style>
+ <script type="text/javascript">
+ document.addEventListener('DOMContentLoaded', function() {
+ // 导航菜单切换功能
+ const menuToggle = document.querySelector('.menu-toggle');
+ const navLinks = document.querySelector('.nav-links');
+ 
+ // 修复：增加判断，避免移动端菜单按钮不存在时报错
+ if (menuToggle && navLinks) {
+ menuToggle.addEventListener('click', function() {
+ navLinks.classList.toggle('active');
+ });
+ }
+ 
+ // 返回顶部功能增强
+ const backToTopButton = document.createElement('div');
+ backToTopButton.className = 'back-to-top hide';
+ backToTopButton.innerHTML = '↑';
+ document.body.appendChild(backToTopButton);
+ 
+ // 滚动事件监听
+ let lastScrollTop = 0;
+ const scrollThreshold = 200;
+ 
+ window.addEventListener('scroll', function() {
+ const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+ 
+ if (scrollTop > scrollThreshold && scrollTop > lastScrollTop) {
+ backToTopButton.classList.remove('hide');
+ backToTopButton.classList.add('show');
+ } else if (scrollTop <= scrollThreshold || scrollTop < lastScrollTop - 50) {
+ backToTopButton.classList.remove('show');
+ backToTopButton.classList.add('hide');
+ }
+ 
+ lastScrollTop = scrollTop <= 0 ? 0 : scrollTop;
+ });
+ 
+ // 点击返回顶部
+ backToTopButton.addEventListener('click', function() {
+ const scrollToTop = () => {
+ const position = window.pageYOffset || document.documentElement.scrollTop;
+ 
+ if (position > 0) {
+ window.requestAnimationFrame(scrollToTop);
+ window.scrollTo(0, position - Math.max(20, position / 10));
+ }
+ };
+ 
+ scrollToTop();
+ });
 
-            // 图片瀑布流和弹窗功能
-            const modal = document.createElement('div');
-            modal.className = 'image-modal';
-            // 弹窗结构增加文字展示区域
-            modal.innerHTML = `
-                <div class="modal-content">
-                    <span class="close-modal"><i class="fa fa-times"></i></span>
-                    <span class="modal-prev"><i class="fa fa-chevron-left"></i></span>
-                    <div class="modal-img-container">
-                        <img class="modal-img" src="" alt="图片预览">
-                    </div>
-                    <div class="modal-caption"></div> <!-- 文字内容区域 -->
-                    <span class="modal-next"><i class="fa fa-chevron-right"></i></span>
-                </div>
-            `;
-            document.body.appendChild(modal);
+ // 图片瀑布流和弹窗功能
+ const modal = document.createElement('div');
+ modal.className = 'image-modal';
+ // 弹窗结构增加文字展示区域
+ modal.innerHTML = `
+ <div class="modal-content">
+ <span class="close-modal">✕</span>
+ <span class="modal-prev">‹</span>
+ <div class="modal-img-container">
+ <img class="modal-img" src="" alt="图片预览">
+ </div>
+ <div class="modal-caption"></div> <!-- 文字内容区域 -->
+ <span class="modal-next">›</span>
+ </div>
+ `;
+ document.body.appendChild(modal);
 
-            const modalImg = modal.querySelector('.modal-img');
-            const modalCaption = modal.querySelector('.modal-caption'); // 获取文字容器
-            const closeBtn = modal.querySelector('.close-modal');
-            const prevBtn = modal.querySelector('.modal-prev');
-            const nextBtn = modal.querySelector('.modal-next');
-            const images = document.querySelectorAll('.masonry-img');
-            let currentIndex = 0;
+ const modalImg = modal.querySelector('.modal-img');
+ const modalCaption = modal.querySelector('.modal-caption'); // 获取文字容器
+ const closeBtn = modal.querySelector('.close-modal');
+ const prevBtn = modal.querySelector('.modal-prev');
+ const nextBtn = modal.querySelector('.modal-next');
+ const images = document.querySelectorAll('.masonry-img');
+ let currentIndex = 0;
 
-            // 打开弹窗 - 同时显示文字内容
-            images.forEach((img, index) => {
-                img.addEventListener('click', () => {
-                    modalImg.src = img.src;
-                    // 获取图片的描述文字并显示
-                    modalCaption.textContent = img.dataset.caption || '图片展示';
-                    currentIndex = index;
-                    modal.classList.add('active');
-                    document.body.style.overflow = 'hidden';
-                });
-            });
+ // 打开弹窗 - 同时显示文字内容
+ images.forEach((img, index) => {
+ img.addEventListener('click', () => {
+ modalImg.src = img.src;
+ // 获取图片的描述文字并显示
+ modalCaption.textContent = img.dataset.caption || '图片展示';
+ currentIndex = index;
+ modal.classList.add('active');
+ document.body.style.overflow = 'hidden';
+ });
+ });
 
-            // 关闭弹窗
-            closeBtn.addEventListener('click', () => {
-                modal.classList.remove('active');
-                document.body.style.overflow = '';
-            });
+ // 关闭弹窗
+ closeBtn.addEventListener('click', () => {
+ modal.classList.remove('active');
+ document.body.style.overflow = '';
+ });
 
-            // 点击弹窗外部关闭
-            modal.addEventListener('click', (e) => {
-                if (e.target === modal) {
-                    modal.classList.remove('active');
-                    document.body.style.overflow = '';
-                }
-            });
+ // 点击弹窗外部关闭
+ modal.addEventListener('click', (e) => {
+ if (e.target === modal) {
+ modal.classList.remove('active');
+ document.body.style.overflow = '';
+ }
+ });
 
-            // 上一张图片 - 同步更新文字
-            prevBtn.addEventListener('click', (e) => {
-                e.stopPropagation();
-                currentIndex = (currentIndex - 1 + images.length) % images.length;
-                modalImg.src = images[currentIndex].src;
-                modalCaption.textContent = images[currentIndex].dataset.caption || '图片展示';
-            });
+ // 上一张图片 - 同步更新文字
+ prevBtn.addEventListener('click', (e) => {
+ e.stopPropagation();
+ currentIndex = (currentIndex - 1 + images.length) % images.length;
+ modalImg.src = images[currentIndex].src;
+ modalCaption.textContent = images[currentIndex].dataset.caption || '图片展示';
+ });
 
-            // 下一张图片 - 同步更新文字
-            nextBtn.addEventListener('click', (e) => {
-                e.stopPropagation();
-                currentIndex = (currentIndex + 1) % images.length;
-                modalImg.src = images[currentIndex].src;
-                modalCaption.textContent = images[currentIndex].dataset.caption || '图片展示';
-            });
+ // 下一张图片 - 同步更新文字
+ nextBtn.addEventListener('click', (e) => {
+ e.stopPropagation();
+ currentIndex = (currentIndex + 1) % images.length;
+ modalImg.src = images[currentIndex].src;
+ modalCaption.textContent = images[currentIndex].dataset.caption || '图片展示';
+ });
 
-            // 键盘导航 - 同步更新文字
-            document.addEventListener('keydown', (e) => {
-                if (!modal.classList.contains('active')) return;
-                
-                if (e.key === 'Escape') {
-                    modal.classList.remove('active');
-                    document.body.style.overflow = '';
-                } else if (e.key === 'ArrowLeft') {
-                    currentIndex = (currentIndex - 1 + images.length) % images.length;
-                    modalImg.src = images[currentIndex].src;
-                    modalCaption.textContent = images[currentIndex].dataset.caption || '图片展示';
-                } else if (e.key === 'ArrowRight') {
-                    currentIndex = (currentIndex + 1) % images.length;
-                    modalImg.src = images[currentIndex].src;
-                    modalCaption.textContent = images[currentIndex].dataset.caption || '图片展示';
-                }
-            });
-        });
-    </script>
-    <meta name="color-scheme" content="dark">
+ // 键盘导航 - 同步更新文字
+ document.addEventListener('keydown', (e) => {
+ if (!modal.classList.contains('active')) return;
+ 
+ if (e.key === 'Escape') {
+ modal.classList.remove('active');
+ document.body.style.overflow = '';
+ } else if (e.key === 'ArrowLeft') {
+ currentIndex = (currentIndex - 1 + images.length) % images.length;
+ modalImg.src = images[currentIndex].src;
+ modalCaption.textContent = images[currentIndex].dataset.caption || '图片展示';
+ } else if (e.key === 'ArrowRight') {
+ currentIndex = (currentIndex + 1) % images.length;
+ modalImg.src = images[currentIndex].src;
+ modalCaption.textContent = images[currentIndex].dataset.caption || '图片展示';
+ }
+ });
+ });
+ </script>
+ <meta name="color-scheme" content="dark">
 </head>
 <body>
-    <!-- 导航菜单 -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="/index.html" class="logo">
-            <img src="/logo.png" width="250" height="50" alt="" />
-            </a>
-            <ul class="nav-links">
-                <li><a href="./"><i class="bi bi-browser-firefox"></i> 网站首页</a></li>
-                <li><a href="/blog.html"><i class="bi bi-reddit"></i> 个人博客</a></li>
-                <li><a href="/image.html" class="active"><i class="bi bi-card-image"></i> 图片画廊</a></li>
-                <li><a href="/mp3.html"><i class="bi bi-earbuds"></i> 音乐试听</a></li>
-                <li><a href="/video.html"><i class="bi bi-camera-reels"></i> 电影推荐</a></li>
-                <li><a href="/tool.html"><i class="bi bi-tools"></i> 在线工具</a></li>
-                <li><a href="/ly.html"><i class="bi bi-easel2"></i> 春晚直播</a></li>
-                <li><a href="/ds.html"><i class="bi bi-cup-hot"></i> 赞助打赏</a></li>
-            </ul>
-            <div class="menu-toggle">
-                <i class="bi bi-filter-circle-fill"></i>
-            </div>
-        </div>
-    </nav>
-    
-    <div class="container">
-        <!-- 图片瀑布流区域 -->
-        <section class="gallery-section">
-            <h2 class="gallery-title"><i class="fa-solid fa-images"></i> 林熙AI图片生成 提示词库</h2>
-            <div class="masonry-grid">
-                <!-- 示例图片 - 添加data-caption属性存储文字内容 -->
+ <!-- 导航菜单 -->
+ <nav class="navbar">
+ <div class="nav-container">
+ <a href="/index.html" class="logo">
+ <img src="/logo.png" width="250" height="50" alt="" />
+ </a>
+ <ul class="nav-links">
+ <li><a href="./"> 网站首页</a></li>
+ <li><a href="/blog.html"> 个人博客</a></li>
+ <li><a href="/image.html" class="active"> 图片画廊</a></li>
+ <li><a href="/mp3.html"> 音乐试听</a></li>
+ <li><a href="/video.html"> 电影推荐</a></li>
+ <li><a href="/tool.html"> 在线工具</a></li>
+ <li><a href="/ly.html"> 春晚直播</a></li>
+ <li><a href="/ds.html"> 赞助打赏</a></li>
+ </ul>
+ <div class="menu-toggle">
+ ☰
+ </div>
+ </div>
+ </nav>
+ 
+ <div class="container">
+ <!-- 图片瀑布流区域 -->
+ <section class="gallery-section">
+ <h2 class="gallery-title"> 林熙AI图片生成 提示词库</h2>
+ <div class="masonry-grid">
+ <!-- 示例图片 - 添加data-caption属性存储文字内容 -->
 <div class="masonry-item">
 <img src="https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEDrDZo-T3ut0dQiDef0lWCi8aqkxR3dAACQyQAAoqNyFfgTOcF_TzJ7DYE.png" class="masonry-img" data-caption="提示词：线条漫画插画写实风格，半真实，立体仿真人，仿真皮肤，OC质感，超清画质32K，黑色线条厚涂，一位现代女子，身高172，温柔有气质，肤白貌美大长腿，凹凸有致，26岁，高冷御姐脸，眼睛很美，妆容精致。 女生留着黑棕色长直发，雾霾蓝色宽松衬衫斜穿露单肩，深灰色丝光棉不规则包臀中裙，腰部系着名牌腰带，黑色八厘米细跟高跟鞋。斜挎名牌黑色漆皮小包包。">
 </div>
 <div class="masonry-item">
-<img src="https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEDrDdo-T7TnQk9raRcOw4X6kIBdgafKgACSCQAAoqNyFfqfCw62Zm6qDYE.png" class="masonry-img" data-caption="提示词：国风动漫风格，工笔画，图片以深棕色调，一年轻女子，骑一毛驴，身穿明朝传统风格的服饰，骑上毛驴从荒野土路走来。她面容娇美，头插一小花，毛驴身后还驮着二箩筐，箩筐里装有包袱和农产品。夕阳照在她身上，一派温馨祥和的画面">
+<img src="https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEDrDdo-TC6ZYfhyypX7QR23UTd7KNcEo9njw6N8K6NyFfqfCw62Zm6qDYE.png" class="masonry-img" data-caption="提示词：国风动漫风格，工笔画，图片以深棕色调，一年轻女子，骑一毛驴，身穿明朝传统风格的服饰，骑上毛驴从荒野土路走来。她面容娇美，头插一小花，毛驴身后还驮着二箩筐，箩筐里装有包袱和农产品。夕阳照在她身上，一派温馨祥和的画面">
 </div>
 <div class="masonry-item">
-<img src="https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEDrDho-T9np2REjzVDGfCfMnMKXHfrswACSSQAAoqNyFd6oOQx2KggazYE.png" class="masonry-img" data-caption="提示词：全身港漫特写，柯镇恶，面容沧桑不怒自威，黑色瞳孔，眉头紧锁尽显刚毅决绝，灰色短须长发，尽显江湖风霜，头戴巨大旧毡帽，身穿粗布灰色短打劲装，腰间缠着布带，绑腿布鞋，手持沉重木纹龙头杖矗立，腰间挂有酒葫芦，虽衣衫简朴但身形挺拔如松，周身气场沉雄，背景为雨夜破庙或荒废酒馆，电闪雷鸣照亮残破环境，凸显其嫉恶如仇坚韧不拔的侠者气概，港漫画风，线条粗犷有力，黑色彩对比强烈，光影效果极具戏剧张力。">
+<img src="https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEDrDho-TC6ZYfhyypX7QR23UTd7KNcEo9njw6N8K6NyFd6oOQx2KggazYE.png" class="masonry-img" data-caption="提示词：全身港漫特写，柯镇恶，面容沧桑不怒自威，黑色瞳孔，眉头紧锁尽显刚毅决绝，灰色短须长发，尽显江湖风霜，头戴巨大旧毡帽，身穿粗布灰色短打劲装，腰间缠着布带，绑腿布鞋，手持沉重木纹龙头杖矗立，腰间挂有酒葫芦，虽衣衫简朴但身形挺拔如松，周身气场沉雄，背景为雨夜破庙或荒废酒馆，电闪雷鸣照亮残破环境，凸显其嫉恶如仇坚韧不拔的侠者气概，港漫画风，线条粗犷有力，黑色彩对比强烈，光影效果极具戏剧张力。">
 </div>
 <div class="masonry-item">
 <img src="https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEDrDlo-T_AjxXuJGxEo3JgWpSuCdhucwACSiQAAoqNyFf4NRL5NdFNrzYE.png" class="masonry-img" data-caption="提示词：Moebius (Jean Giraud)风格，极繁主义，极致表现力，浪漫感，细节完美，大师杰作。 创作一幅清新治愈的插画，全图翠绿色调 高空鳥瞰圖 插画，画面呈现雨中的清新自然场景，有大片翠绿植物，一只白色圆滚滚的生物手拿芋头叶子挡雨安静坐在水边石台上，背景是朦胧雨雾与淡蓝天空，营造静谧、诗意的节气氛围">
@@ -837,10 +848,10 @@
 <img src="https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEDrEZo-UYzMrRwS8NUYFEnC5IM1KL-xAACXCQAAoqNyFfE00UIvhEk0zYE.png" class="masonry-img" data-caption="提示词：一位皮肤白皙、眼神单纯可爱的长发猫妖少女，编着一条粗长麻花辫垂到脚踝，发丝凌乱，穿着军绿色短款工装外套，内搭黑色工字背心，下着卡其色多口袋工装裤，系着黑色腰带，脚穿黑色马丁靴，戴着黑色鸭舌帽、指虎戒指，站在废旧工厂前，白色背景，人物特写，幻想风格，浅景深，光斑，光影对比，神秘、微光氛围，服装繁复细节、复古、层层叠叠风格，CG、游戏风格、oc渲染，超高清、面部高清，清透、色彩饱满有层次">
 </div>
 <div class="masonry-item">
-<img src="https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEDrEdo-UZ7NRSEkm9Uqh-TCvUqOxbmmgACXSQAAoqNyFf8Sq5UIrWuODYE.png" class="masonry-img" data-caption="提示词：山海经妖人，背景山水，暗黑，电影写实感">
+<img src="https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEDrEdo-UZ7NRSEkm9Uqh-TC6ZYfhyypX7QR23UTd7KNcEo9njw6N8K6DYE.png" class="masonry-img" data-caption="提示词：山海经妖人，背景山水，暗黑，电影写实感">
 </div>
 <div class="masonry-item">
-<img src="https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEDrEho-UbH60sLDfDTJvQe1anwzBgEhgACXiQAAoqNyFcoCiPnqCOqcTYE.png" class="masonry-img" data-caption="提示词：封建时代日本城堡位于海中的海岛上，离陆地非常近，城堡的三面都是悬崖峭壁，只有北面有片缓坡一直通往临近的海岛，山上的城堡从南面的正门延伸出一条路通到海岛的岸边，通过简易的浮桥与陆地相连。临近海岛上有个码头（停着几条日本古代安宅船），对面陆地上是有人居住的城镇，浮世绘风格，海洋场景，历史绘画，古代日本，远景，壮丽氛围，精细描绘。">
+<img src="https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEDrEho-UbH60sLDfDTC6ZYfhyypX7QR23UTd7KNcEo9njw6N8K6COqcTYE.png" class="masonry-img" data-caption="提示词：封建时代日本城堡位于海中的海岛上，离陆地非常近，城堡的三面都是悬崖峭壁，只有北面有片缓坡一直通往临近的海岛，山上的城堡从南面的正门延伸出一条路通到海岛的岸边，通过简易的浮桥与陆地相连。临近海岛上有个码头（停着几条日本古代安宅船），对面陆地上是有人居住的城镇，浮世绘风格，海洋场景，历史绘画，古代日本，远景，壮丽氛围，精细描绘。">
 </div>
 <div class="masonry-item">
 <img src="https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEDrElo-UbzEzuxP9YwZJGCpogCpTfeEwACXyQAAoqNyFcLvLjBFSiGAAE2BA.png" class="masonry-img" data-caption="提示词：唐朝汉服，米色暗纹 齐腰襦裙，盘发发髻，身材高挑，御姐美人，高雅气质，超清画质高细节，发丝细腻，皮肤白皙，细腻厚涂 大师级作品，细节丰富，细节优化，高清图，绝美容颜，亮色系色调，CG渲染，动漫风格">
@@ -850,17 +861,17 @@
 </div>
 <!-- 更多图片... -->
 
-            </div>
-        </section>
-    </div>
-    
-    <!-- 底部版权信息 -->
-    <footer>
-        <div class="copyright">
-            <p><i class="bi bi-cc-circle-fill"></i> <a href="./" target="_blank">林熙导航网 - AI生图提示词</a> 版权所有</p>
-            <p>本站提供的工具仅供学习交流使用，请勿用于商业用途</p>
-            <p><a href="/icp" target="_blank"><i class="bi bi-browser-firefox" style="color: #a79552;"></i> 萌ICP备10000000号-1</a></p>
-        </div>
-    </footer>
+ </div>
+ </section>
+ </div>
+ 
+ <!-- 底部版权信息 -->
+ <footer>
+ <div class="copyright">
+ <p> <a href="./" target="_blank">林熙导航网 - AI生图提示词</a> 版权所有</p>
+ <p>本站提供的工具仅供学习交流使用，请勿用于商业用途</p>
+ <p><a href="/icp" target="_blank"> 萌ICP备10000000号-1</a></p>
+ </div>
+ </footer>
 </body>
 </html>
