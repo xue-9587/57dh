@@ -5,12 +5,23 @@
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="Keywords" content="林熙导航网,林熙网址收录,在线工具，林熙资源网，林熙blog"/>
-    <meta name="description" content="林熙导航网，免费在线图片格式转换工具！"/>
+    <meta name="description" content="在线图片格式转换，免费提供图片格式转换！"/>
     <title>⎛⎝ 林熙导航网 ⎠⎞ 丨在线图片格式转换</title>
     <link href="/favicon.ico" rel="icon">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
     <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
     <style>
+    @font-face {
+  font-family: "乐米柔和圆体";
+  src: url("https://57dh.sylu.cc/%E4%B9%90%E7%B1%B3%E6%B2%90%E5%92%8C%E5%9C%86%E4%BD%93.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap; /* 字体没加载完先用系统字体，避免空白文字 */
+}
+
+/* 全局全部网页使用该字体，保留兜底系统字体 */
+* {
+  font-family: "乐米柔和圆体", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+}
 @font-face {
     font-family: 'MyCustomFont';
     src:url('/kl.ttf') format('truetype');
@@ -786,17 +797,17 @@
 <img src="/logo.png" width="250" height="50" alt="" />
             </a>
             <ul class="nav-links">
-                <li><a href="./"><i class="bi bi-browser-firefox"></i> 网站首页</a></li>
-                <li><a href="/blog.html"><i class="bi bi-reddit"></i> 个人博客</a></li>
-                <li><a href="/epic.html"><i class="bi bi-controller"></i> Epic限免</a></li>
-                <li><a href="/mp3.html"><i class="bi bi-earbuds"></i> 音乐试听</a></li>
-                <li><a href="/video.html"><i class="bi bi-camera-reels"></i> 电影推荐</a></li>
-                <li><a href="/tool.html" class="active"><i class="bi bi-tools"></i> 在线工具</a></li>
-                <li><a href="/ly.html"><i class="bi bi-easel2"></i> 春晚直播</a></li>
-                <li><a href="/ds.html"><i class="bi bi-cup-hot"></i> 赞助打赏</a></li>
+                <li><a href="./">网站首页</a></li>
+                <li><a href="/blog.html">个人博客</a></li>
+                <li><a href="/epic.html">Epic限免</a></li>
+                <li><a href="/mp3.html">音乐试听</a></li>
+                <li><a href="/video.html">电影推荐</a></li>
+                <li><a href="/tool.html" class="active">在线工具</a></li>
+                <li><a href="/ly.html">春晚直播</a></li>
+                <li><a href="/ds.html">赞助打赏</a></li>
             </ul>
             <div class="menu-toggle">
-                <i class="bi bi-filter-circle-fill"></i>
+                ☰
             </div>
         </div>
     </nav>
@@ -805,17 +816,17 @@
     <div class="container">
         <div class="image-converter">
             <div class="converter-header">
-                <h2><i class="fa-solid fa-image"></i> 在线图片格式转换工具</h2>
+                <h2>在线图片格式转换工具</h2>
                 <p>支持单个或批量上传图片，一键转换为 PNG / JPG / WEBP 格式，可调节质量与尺寸，纯浏览器本地处理，图片不上传服务器</p>
             </div>
             
             <div class="converter-content">
                 <!-- 左侧：上传 + 设置 -->
                 <div class="upload-section">
-                    <h3><i class="fa-solid fa-upload"></i> 上传与设置</h3>
+                    <h3>上传与设置</h3>
                     
                     <div class="upload-area" id="upload-area">
-                        <i class="fa-solid fa-cloud-arrow-up"></i>
+                        <i>⬆</i>
                         <p>点击或拖拽图片到此处上传</p>
                         <p class="small">支持 JPG、PNG、WEBP、BMP、GIF 等格式，可多选 / 批量</p>
                         <input type="file" id="file-input" accept="image/*" multiple>
@@ -850,28 +861,28 @@
                     
                     <div class="action-buttons">
                         <button id="convert-button" class="btn btn-primary" disabled>
-                            <i class="fa-solid fa-wand-magic-sparkles"></i> 开始转换
+                            开始转换
                         </button>
                         <button id="clear-button" class="btn btn-primary" disabled>
-                            <i class="fa-solid fa-trash-can"></i> 清空
+                            清空
                         </button>
                     </div>
                 </div>
                 
                 <!-- 右侧：结果 -->
                 <div class="result-section">
-                    <h3><i class="fa-solid fa-eye"></i> 转换结果</h3>
+                    <h3>转换结果</h3>
                     
                     <div class="result-toolbar">
                         <span class="result-status" id="result-status">尚未转换</span>
                         <button id="download-all-button" class="btn btn-primary" disabled>
-                            <i class="fa-solid fa-file-zipper"></i> 下载全部 (ZIP)
+                            ↓ 下载全部 (ZIP)
                         </button>
                     </div>
                     
                     <div class="results-grid" id="results-grid">
                         <div class="preview-placeholder" id="result-placeholder">
-                            <i class="fa-solid fa-images"></i>
+                            <i>🖼</i>
                             <p>转换后的图片将显示在这里</p>
                         </div>
                     </div>
@@ -883,9 +894,9 @@
     <!-- 底部版权信息 -->
     <footer>
         <div class="copyright">
-            <p><i class="bi bi-cc-circle-fill"></i> <a href="./" target="_blank">林熙图片格式转换工具</a> 版权所有</p>
+            <p><a href="./" target="_blank">林熙图片格式转换工具</a> 版权所有</p>
             <p>本站工具完全在浏览器本地处理，图片不会上传到任何服务器</p>
-            <p><a href="/icp" target="_blank"><i class="bi bi-browser-firefox" style="color: #a79552;"></i> 萌ICP备10000000号-1</a></p>
+            <p><a href="/icp" target="_blank">萌ICP备10000000号-1</a></p>
         </div>
     </footer>
 
@@ -902,7 +913,7 @@
             // 返回顶部功能增强
             const backToTopButton = document.createElement('div');
             backToTopButton.className = 'back-to-top hide';
-            backToTopButton.innerHTML = '<i class="bi bi-rocket-fill"></i>';
+            backToTopButton.innerHTML = '↑';
             document.body.appendChild(backToTopButton);
             
             let lastScrollTop = 0;
@@ -1000,10 +1011,9 @@
                     const div = document.createElement('div');
                     div.className = 'file-item';
                     div.innerHTML = `
-                        <i class="fa-solid fa-file-image"></i>
-                        <span class="fname" title="${escapeHtml(item.file.name)}">${escapeHtml(item.file.name)}</span>
+                                                <span class="fname" title="${escapeHtml(item.file.name)}">${escapeHtml(item.file.name)}</span>
                         <span class="fsize">${formatBytes(item.file.size)}</span>
-                        <i class="fa-solid fa-xmark fremove" data-id="${item.id}"></i>
+                        <i class="fremove" data-id="${item.id}">✕</i>
                     `;
                     fileListEl.appendChild(div);
                 });
@@ -1175,7 +1185,7 @@
                                 <span class="rsize">${formatBytes(r.size)}</span>
                             </div>
                             <a class="btn btn-primary download-one" download="${escapeHtml(r.name)}" href="${r.url}">
-                                <i class="fa-solid fa-download"></i> 下载
+                                ↓ 下载
                             </a>
                         `;
                     } else {
@@ -1185,7 +1195,7 @@
                                 <span class="rname" title="${escapeHtml(item.file.name)}">${escapeHtml(item.file.name)}</span>
                                 <span class="rsize">待转换 · ${formatBytes(item.file.size)}</span>
                             </div>
-                            <span class="pending-badge"><i class="fa-solid fa-clock"></i> 未转换</span>
+                            <span class="pending-badge">⏳ 未转换</span>
                         `;
                     }
                     resultsGrid.appendChild(card);
@@ -1201,7 +1211,7 @@
                     try {
                         downloadAllButton.disabled = true;
                         const oldText = downloadAllButton.innerHTML;
-                        downloadAllButton.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> 打包中…';
+                        downloadAllButton.innerHTML = '⏳ 打包中…';
                         const zip = new JSZip();
                         for (const r of converted) {
                             const buf = await r.blob.arrayBuffer();
