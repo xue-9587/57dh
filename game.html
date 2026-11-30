@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+ <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <meta name="Keywords" content="林熙导航网,僵尸猎手,末日生存,在线工具，林熙资源网，林熙blog" />
+ <meta name="description" content="泽诚工作室，个人自制游戏中心，提供免费在线游玩！" />
+ <title>⎛⎝ 林熙导航网 ⎠⎞ - 自制游戏中心</title>
+ <link href="/favicon.ico" rel="icon">
+ <body oncontextmenu=self.event.returnValue=false>
+ <style>
+ @font-face {
+  font-family: "乐米柔和圆体";
+  src: url("https://57dh.sylu.cc/%E4%B9%90%E7%B1%B3%E6%B2%90%E5%92%8C%E5%9C%86%E4%BD%93.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+/* 全局全部网页使用该字体，保留兜底系统字体 */
+* {
+  font-family: "乐米柔和圆体", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+}
+* {
+ box-sizing: border-box;
+ margin: 0;
+ padding: 0;
+ }
+ /* 暗色拟态核心背景：深灰基调，统一暗色拟态视觉基础 */
+ body {
+ background: #2b2f36;
+ color: #c8cdd6;
+ font-family: "乐米柔和圆体", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+ min-height: 100vh;
+ padding: 0;
+ line-height: 1.6;
+ scroll-behavior: smooth;
+ display: flex;
+ flex-direction: column;
+ overflow-x: hidden;
+ }
+ /* 导航菜单样式 - 新拟态 */
+ .navbar {
+ background: #2d3139;
+ padding: 0 20px;
+ position: relative;
+ z-index: 100;
+ box-shadow:
+ 8px 8px 16px #1f2228,
+ -8px -8px 16px #3b4049;
+ border-radius: 0 0 20px 20px;
+ }
+ .nav-container {
+ max-width: 1600px;
+ margin: 0 auto;
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ height: 70px;
+ }
+ .logo {
+ color: #cbd2dc;
+ font-size: 1.5rem;
+ font-weight: bold;
+ text-decoration: none;
+ display: flex;
+ align-items: center;
+ gap: 10px;
+ }
+ .logo i {
+ color: #8b95a3;
+ }
+ .nav-links {
+ display: flex;
+ list-style: none;
+ gap: 30px;
+ }
+ .nav-links a {
+ color: #aeb6c2;
+ text-decoration: none;
+ font-size: 1rem;
+ transition: all 0.3s ease;
+ padding: 8px 15px;
+ border-radius: 10px;
+ position: relative;
+ }
+ .nav-links a:hover {
+ color: #4299e1;
+ box-shadow:
+ inset 4px 4px 8px #1f2228,
+ inset -4px -4px 8px #3b4049;
+ }
+ .nav-links a.active {
+ color: #4299e1;
+ box-shadow:
+ inset 4px 4px 8px #1f2228,
+ inset -4px -4px 8px #3b4049;
+ }
+ /* 汉堡菜单按钮 - 新拟态 */
+ .menu-toggle {
+ cursor: pointer;
+ font-size: 1.5rem;
+ color: #aeb6c2;
+ width: 45px;
+ height: 45px;
+ border-radius: 50%;
+ display: none;
+ align-items: center;
+ justify-content: center;
+ box-shadow:
+ 4px 4px 8px #1f2228,
+ -4px -4px 8px #3b4049;
+ }
+ .container {
+ max-width: 1600px;
+ margin: 0 auto;
+ padding: 20px 20px;
+ width: 100%;
+ }
+ /* ========== 游戏风格图文组件：Hero 横幅 ========== */
+ .game-hero {
+ max-width: 1600px;
+ margin: 20px auto;
+ padding: 0 20px;
+ width: 100%;
+ }
+ .game-hero-card {
+ position: relative;
+ overflow: hidden;
+ border-radius: 18px;
+ padding: 36px 34px;
+ background:
+ radial-gradient(1200px 400px at 85% -10%, rgba(255, 90, 90, 0.18), transparent 60%),
+ radial-gradient(900px 380px at 0% 110%, rgba(76, 217, 100, 0.16), transparent 55%),
+ #24282e;
+ box-shadow: 8px 8px 18px rgba(0, 0, 0, 0.55),
+ -8px -8px 18px rgba(255, 255, 255, 0.05);
+ border: 1px solid rgba(124, 252, 154, 0.12);
+ display: grid;
+ grid-template-columns: 1.4fr 1fr;
+ gap: 28px;
+ align-items: center;
+ }
+ /* 像素风扫描线装饰 */
+ .game-hero-card::before {
+ content: "";
+ position: absolute;
+ inset: 0;
+ background: repeating-linear-gradient(
+ 0deg,
+ rgba(255, 255, 255, 0.025) 0 2px,
+ transparent 2px 4px
+ );
+ pointer-events: none;
+ }
+ .hero-badge {
+ display: inline-flex;
+ align-items: center;
+ gap: 8px;
+ align-self: flex-start;
+ font-size: 0.82rem;
+ font-weight: 700;
+ letter-spacing: 1px;
+ color: #b57ee0;
+ background: rgba(168, 106, 212, 0.12);
+ border: 1px dashed rgba(181, 126, 224, 0.45);
+ border-radius: 6px;
+ padding: 6px 12px;
+ text-transform: uppercase;
+ }
+ .hero-badge .dot {
+ width: 8px;
+ height: 8px;
+ border-radius: 50%;
+ background: #b57ee0;
+ box-shadow: 0 0 8px #b57ee0;
+ animation: blink 1.4s infinite;
+ }
+ @keyframes blink {
+ 0%, 100% { opacity: 1; }
+ 50% { opacity: 0.35; }
+ }
+ .hero-title {
+ margin-top: 16px;
+ font-size: clamp(2rem, 4.5vw, 3.2rem);
+ font-weight: 900;
+ line-height: 1.15;
+ color: #f2f5f9;
+ text-shadow: 0 0 18px rgba(124, 252, 154, 0.25), 2px 2px 0 rgba(0, 0, 0, 0.6);
+ }
+ .hero-title .accent {
+ color: #ff5a5a;
+ text-shadow: 0 0 18px rgba(255, 90, 90, 0.4), 2px 2px 0 rgba(0, 0, 0, 0.6);
+ }
+ .hero-desc {
+ margin-top: 14px;
+ max-width: 560px;
+ color: #9aa3b1;
+ font-size: 1rem;
+ }
+ .hero-actions {
+ margin-top: 24px;
+ display: flex;
+ flex-wrap: wrap;
+ gap: 14px;
+ }
+ .hero-btn {
+ display: inline-flex;
+ align-items: center;
+ gap: 8px;
+ padding: 12px 24px;
+ border-radius: 10px;
+ font-size: 0.98rem;
+ font-weight: 700;
+ text-decoration: none;
+ cursor: pointer;
+ border: none;
+ transition: all 0.25s ease;
+ }
+ .hero-btn.primary {
+ color: #eef1f6;
+ background: transparent;
+ border: 1px solid rgba(181, 126, 224, 0.55);
+ box-shadow: inset 3px 3px 8px rgba(0, 0, 0, 0.4), inset -3px -3px 8px rgba(255, 255, 255, 0.04);
+ }
+ .hero-btn.primary:hover {
+ transform: translateY(-2px);
+ border-color: #b57ee0;
+ box-shadow: inset 3px 3px 8px rgba(0, 0, 0, 0.4), 0 0 16px rgba(181, 126, 224, 0.35);
+ }
+ /* 右侧游戏横图封面 自适应完整展示 object‑contain */
+ .hero-cover {
+ position: relative;
+ width: 100%;
+ border-radius: 14px;
+ overflow: hidden;
+ border: 1px solid rgba(124, 252, 154, 0.18);
+ box-shadow: 4px 4px 12px rgba(0, 0, 0, 0.55),
+ -4px -4px 12px rgba(255, 255, 255, 0.05);
+ background: #1a1d22;
+ }
+ .hero-cover img {
+ width: 100%;
+ height: auto;
+ display: block;
+ object-fit: contain;
+ }
+ .hero-cover::after {
+ content: "";
+ position: absolute;
+ inset: 0;
+ background: linear-gradient(180deg, rgba(20, 23, 27, 0) 55%, rgba(20, 23, 27, 0.55) 100%);
+ pointer-events: none;
+ }
+ /* 返回顶部按钮 - 暗色拟态 */
+ .back-to-top {
+ position: fixed;
+ bottom: 30px;
+ right: 30px;
+ background: #2b2f36;
+ color: #c8cdd6;
+ width: 50px;
+ height: 50px;
+ border-radius: 50%;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ font-size: 1.5rem;
+ box-shadow: 5px 5px 11px rgba(0, 0, 0, 0.55),
+ -5px -5px 11px rgba(255, 255, 255, 0.05);
+ cursor: pointer;
+ opacity: 0;
+ visibility: hidden;
+ transition: all 0.3s ease;
+ z-index: 99;
+ border: none;
+ }
+ .back-to-top.show {
+ opacity: 1;
+ visibility: visible;
+ }
+ .back-to-top.hide {
+ opacity: 0;
+ visibility: hidden;
+ }
+ .back-to-top:hover {
+ box-shadow: inset 5px 5px 11px rgba(0, 0, 0, 0.55),
+ inset -5px -5px 11px rgba(255, 255, 255, 0.05);
+ color: #eef1f6;
+ transform: translateY(0);
+ }
+ /* 底部版权信息 - 暗色拟态 */
+ footer {
+ background: #2b2f36;
+ margin-top: auto;
+ padding: 20px 0;
+ box-shadow: 0 -5px 10px rgba(0, 0, 0, 0.35);
+ }
+ .copyright {
+ max-width: 1600px;
+ margin: 0 auto;
+ padding: 0 20px;
+ text-align: center;
+ color: #8b92a0;
+ font-size: 0.9rem;
+ }
+ .copyright p {
+ margin: 5px 0;
+ }
+ .copyright a {
+ color: #c8cdd6;
+ text-decoration: none;
+ transition: all 0.3s ease;
+ padding: 4px 8px;
+ border-radius: 4px;
+ box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.55),
+ -2px -2px 4px rgba(255, 255, 255, 0.05);
+ }
+ .copyright a:hover {
+ color: #eef1f6;
+ box-shadow: inset 2px 2px 4px rgba(0, 0, 0, 0.55),
+ inset -2px -2px 4px rgba(255, 255, 255, 0.05);
+ text-decoration: none;
+ }
+ /* 响应式适配 */
+ @media (max-width: 1200px) {
+ .game-hero-card { grid-template-columns: 1fr; }
+ }
+ @media (max-width: 768px) {
+ .menu-toggle {
+ display: flex;
+ }
+ .nav-links {
+ position: absolute;
+ top: 70px;
+ left: 0;
+ right: 0;
+ background: #2b2f36;
+ flex-direction: column;
+ align-items: center;
+ gap: 15px;
+ padding: 20px 0;
+ box-shadow: 6px 6px 12px rgba(0, 0, 0, 0.55);
+ transform: translateY(-100%);
+ opacity: 0;
+ transition: all 0.3s ease;
+ pointer-events: none;
+ }
+ .nav-links.active {
+ transform: translateY(0);
+ opacity: 1;
+ pointer-events: auto;
+ }
+ .nav-links li { margin: 0; }
+ body { padding: 0; }
+ .copyright {
+ font-size: 0.85rem;
+ padding: 0 15px;
+ }
+ .game-hero, .nav-container, .copyright {
+ max-width: 100%;
+ padding-left: 15px;
+ padding-right: 15px;
+ }
+ .game-hero-card { padding: 26px 20px; }
+ }
+ </style>
+ <script type="text/javascript">
+ document.addEventListener('DOMContentLoaded', function() {
+ // 导航菜单切换功能
+ const menuToggle = document.querySelector('.menu-toggle');
+ const navLinks = document.querySelector('.nav-links');
+ if (menuToggle && navLinks) {
+ menuToggle.addEventListener('click', function() {
+ navLinks.classList.toggle('active');
+ });
+ }
+ // 返回顶部功能增强
+ const backToTopButton = document.createElement('div');
+ backToTopButton.className = 'back-to-top hide';
+ backToTopButton.innerHTML = '↑';
+ document.body.appendChild(backToTopButton);
+ let lastScrollTop = 0;
+ const scrollThreshold = 200;
+ window.addEventListener('scroll', function() {
+ const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+ if (scrollTop > scrollThreshold && scrollTop > lastScrollTop) {
+ backToTopButton.classList.remove('hide');
+ backToTopButton.classList.add('show');
+ } else if (scrollTop <= scrollThreshold || scrollTop < lastScrollTop - 50) {
+ backToTopButton.classList.remove('show');
+ backToTopButton.classList.add('hide');
+ }
+ lastScrollTop = scrollTop <= 0 ? 0 : scrollTop;
+ });
+ backToTopButton.addEventListener('click', function() {
+ const scrollToTop = () => {
+ const position = window.pageYOffset || document.documentElement.scrollTop;
+ if (position > 0) {
+ window.requestAnimationFrame(scrollToTop);
+ window.scrollTo(0, position - Math.max(20, position / 10));
+ }
+ };
+ scrollToTop();
+ });
+ });
+ </script>
+</head>
+<body>
+ <!-- 导航菜单 -->
+ <nav class="navbar">
+ <div class="nav-container">
+ <a href="index.html" class="logo">
+ <img src="/logo.png" width="250" height="50" alt="" />
+ </a>
+ <ul class="nav-links">
+ <li><a href="/index.html"> 网站首页</a></li>
+ <li><a href="/blog.html"> 个人博客</a></li>
+ <li><a href="/epic.html"> Epic限免</a></li>
+ <li><a href="/mp3.html"> 音乐试听</a></li>
+ <li><a href="/video.html"> 电影推荐</a></li>
+ <li><a href="/tool.html"> 在线工具</a></li>
+ <li><a href="/ly.html"> 春晚直播</a></li>
+ <li><a href="/ds.html"> 赞助打赏</a></li>
+ <li><a href="/game.html" class="active"> 自制游戏</a></li>
+ </ul>
+ <div class="menu-toggle">
+ ☰
+ </div>
+ </div>
+ </nav>
+ <!-- ===== 自定义图文组件 第一组 ===== -->
+ <section class="game-hero">
+ <div class="game-hero-card">
+ <div class="hero-left">
+ <span class="hero-badge"><span class="dot"></span>亡灵突袭 · UNDEAD ASSAULT</span>
+ <h1 class="hero-title">亡灵突袭<br><span class="accent">3D 第一人称闯关射击（FPS + 生存）</span> </h1>
+ <p class="hero-desc">五道关卡逐层深入，每关先清理全部僵尸，随后触发变异首领登场；击败首领后进入下一关，通关第 5 关即摧毁巢穴核心、完成游戏。僵尸会主动追击并攻击玩家，场景中的棺材掩体可挡住玩家射线与 Boss 子弹。</p>
+ <div class="hero-actions">
+ <a class="hero-btn primary" href="/game/亡灵突袭.html">开始猎杀</a>
+ </div>
+ </div>
+ <div class="hero-cover">
+ <img src="https://57dh.sylu.cc/img/%E4%BA%A1%E7%81%B5%E7%AA%81%E8%A2%AD.png" alt="僵尸猎手 · 末日废墟横图封面" loading="lazy" />
+ </div>
+ </div>
+ </section>
+ <!-- ===== 自定义图文组件 第二组 ===== -->
+ <section class="game-hero">
+ <div class="game-hero-card">
+ <div class="hero-left">
+ <span class="hero-badge"><span class="dot"></span>僵尸猎手 · Zombie Hunter 3D</span>
+ <h1 class="hero-title">僵尸猎手<br><span class="accent">一款横屏第一人称 3D 僵尸射击游戏。</span> </h1>
+ <p class="hero-desc">废土之夜，僵尸从黑暗中涌来。玩家需要在开阔的废弃广场中不断移动、瞄准、射击，利用有限弹药、医疗包和弹药补给撑过每一波进攻。僵尸拥有不同外观和行动特征，爆头可造成双倍伤害，连续击杀还能触发分数加成。随着波次提升，敌人数量与压力不断增强，考验玩家的反应、走位和射击精度。</p>
+ <div class="hero-actions">
+ <a class="hero-btn primary" href="/game/僵尸猎手.html">开始猎杀</a>
+ </div>
+ </div>
+ <div class="hero-cover">
+ <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/F6Y5bFSEIoukgaxHkEacBuWnnLc" alt="僵尸猎手 · 末日废墟横图封面" loading="lazy" />
+ </div>
+ </div>
+ </section>
+  <!-- ===== 自定义图文组件 第三组 ===== -->
+ <section class="game-hero">
+ <div class="game-hero-card">
+ <div class="hero-left">
+ <span class="hero-badge"><span class="dot"></span>生存任务 · 第 7 封锁区</span>
+ <h1 class="hero-title">僵尸猎手<br><span class="accent">末日猎杀行动</span> 现已开启</h1>
+ <p class="hero-desc">尸潮正在封锁区外围集结，集结你的幸存者小队，清点武器与补给，在夜幕降临前守住最后一道防线。</p>
+ <div class="hero-actions">
+ <a class="hero-btn primary" href="index.html#">🔫 开始猎杀</a>
+ </div>
+ </div>
+ <div class="hero-cover">
+ <img src="https://57dh.sylu.cc/img/%E4%BA%A1%E7%81%B5%E7%AA%81%E8%A2%AD.png" alt="僵尸猎手 · 末日废墟横图封面" loading="lazy" />
+ </div>
+ </div>
+ </section>
+ <!-- 底部版权信息 -->
+ <footer>
+ <div class="copyright">
+ <p>© 2026 <a href="index.html" target="_blank">林熙导航网 - 自制游戏</a> 版权所有</p>
+ <p>本站提供的工具仅供学习交流使用，请勿用于商业用途</p>
+ <p><a href="/icp" target="_blank"> 萌ICP备10000000号-1</a></p>
+ </div>
+ </footer>
+</body>
+</html>
